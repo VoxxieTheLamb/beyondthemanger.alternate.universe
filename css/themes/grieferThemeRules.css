@@ -1,0 +1,264 @@
+.doggie-wave-cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 44px;
+    height: 36px;
+    pointer-events: none;
+    z-index: 1000000;
+    opacity: 0;
+    transform-origin: 36px 18px;
+    filter: drop-shadow(0 0 8px rgba(255, 0, 204, 0.85)) drop-shadow(0 0 14px rgba(250, 204, 21, 0.7));
+    transition: opacity 0.15s ease;
+}
+.doggie-wave-cursor.is-visible {
+    opacity: 1;
+}
+.doggie-wave-cursor.is-dashing svg {
+    transform: scale(1.14) rotate(-8deg);
+    filter: drop-shadow(0 0 14px #facc15) drop-shadow(0 0 22px #ff00cc);
+    transition: transform 0.08s ease;
+}
+.doggie-wave-cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 44px;
+    height: 36px;
+    pointer-events: none;
+    z-index: 1000000;
+    opacity: 0;
+    transform-origin: 40px 18px;
+    filter: drop-shadow(0 0 8px rgba(255, 0, 221, 0.9)) drop-shadow(0 0 14px rgba(255, 240, 77, 0.75));
+    transition: opacity 0.15s ease;
+}
+.doggie-wave-cursor.is-visible {
+    opacity: 1;
+}
+.doggie-wave-cursor.is-dashing svg {
+    transform: scale(1.16);
+    filter: drop-shadow(0 0 14px #fff04d) drop-shadow(0 0 22px #ff00dd);
+    transition: transform 0.08s ease;
+}
+.doggie-wave-trail-canvas {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    z-index: 999999;
+}
+.griefer-context-menu {
+    position: fixed !important;
+    min-width: 265px;
+    padding: 12px 14px;
+    background: linear-gradient(165deg, rgba(14, 0, 0, 0.98) 0%, rgba(36, 0, 0, 0.97) 100%);
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 10px;
+    box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.95),
+    0 0 28px rgba(204, 0, 0, 0.75),
+    inset 0 0 18px rgba(255, 0, 221, 0.16);
+    backdrop-filter: blur(12px);
+    font-family: 'Consolas', 'Courier New', monospace;
+    z-index: 999999 !important;
+    animation: popIn 0.15s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.grief-ctx-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    color: #ffffff;
+    border-bottom: 1.5px solid rgba(255, 255, 255, 0.35);
+    padding-bottom: 7px;
+    margin-bottom: 7px;
+}
+.grief-ctx-badge {
+    padding: 2px 7px;
+    border-radius: 4px;
+    background: linear-gradient(90deg, #ff00dd, #ffae42);
+    color: #09090b;
+    font-size: 10px;
+    font-weight: 900;
+}
+.grief-ctx-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 7px 9px;
+    border-radius: 6px;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #ffffff;
+    transition: background 0.14s ease, transform 0.14s ease, color 0.14s ease;
+}
+.grief-ctx-item:hover {
+    background: rgba(204, 0, 0, 0.38);
+    color: #fff04d;
+    transform: translateX(3px);
+}
+.grief-ctx-key {
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #ff4db8;
+}
+.grief-ctx-sep {
+    height: 1px;
+    background: linear-gradient(90deg, #cc0000, #ffffff, #ff00dd);
+    opacity: 0.55;
+    margin: 6px 0;
+}
+.griefer-wave-flash {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 99990;
+    background: radial-gradient(circle at center, rgba(255, 0, 221, 0.42) 0%, rgba(204, 0, 0, 0.55) 55%, rgba(0, 0, 0, 0) 100%);
+    animation: mischievousFlashFade 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+html body.theme-griefer input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none !important;
+    appearance: none !important;
+    width: 24px !important;
+    height: 24px !important;
+    border: 2px solid #fff04d !important;
+    border-radius: 50% !important;
+    background: url('../otherpics/DoggieBall.jpg') center / cover no-repeat !important;
+    box-shadow: 0 0 10px rgba(255, 0, 221, 0.95), 0 0 16px rgba(255, 240, 77, 0.75) !important;
+    transform: rotate(var(--doggie-ball-rot, 0deg)) scale(1.12) !important;
+}
+body.theme-griefer {
+    background: radial-gradient(circle at 50% 18%, rgba(204, 0, 0, 0.36) 0%, rgba(120, 0, 0, 0.22) 38%, rgba(0, 0, 0, 1) 74%), #000000 !important;
+    background-attachment: fixed !important;
+    color: #ffffff !important;
+    box-shadow: inset 0 0 170px rgba(204, 0, 0, 0.48), inset 0 0 70px rgba(255, 255, 255, 0.1) !important;
+}
+
+body.theme-griefer::before {
+    content: "" !important;
+    position: fixed !important;
+    inset: 0 !important;
+    pointer-events: none !important;
+    z-index: 1 !important;
+    background: radial-gradient(circle at 50% 16%, rgba(220, 38, 38, 0.32) 0%, rgba(153, 27, 27, 0.16) 44%, transparent 72%) !important;
+    animation: solver-core-pulse 2.6s ease-in-out infinite alternate !important;
+}
+
+body.theme-griefer::after {
+    content: "" !important;
+    position: fixed !important;
+    inset: 0 !important;
+    pointer-events: none !important;
+    z-index: 1 !important;
+    background: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.035) 0px,
+    rgba(255, 255, 255, 0.035) 1px,
+    transparent 1px,
+    transparent 4px
+    ) !important;
+    box-shadow: inset 0 0 165px rgba(204, 0, 0, 0.72), inset 0 0 50px rgba(255, 255, 255, 0.2) !important;
+    animation: curious-light-breathe 3.2s ease-in-out infinite !important;
+}
+
+body.theme-griefer .center-text h1 {
+    background: linear-gradient(180deg, #ffffff 22%, #fca5a5 60%, #cc0000 100%) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    filter: drop-shadow(0 0 20px rgba(204, 0, 0, 0.85)) drop-shadow(0 4px 16px rgba(255, 255, 255, 0.35)) !important;
+}
+
+body.theme-griefer .subtitle-main {
+    background: linear-gradient(90deg, #ffffff, #ef4444) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+}
+
+body.theme-griefer #searchInput {
+    border-color: #ffffff !important;
+    background-color: rgba(8, 0, 0, 0.95) !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 22px rgba(204, 0, 0, 0.9), 0 0 12px rgba(255, 255, 255, 0.45) !important;
+}
+
+body.theme-griefer .site-navbar,
+body.theme-griefer .synopsis-card,
+body.theme-griefer .story-stat,
+body.theme-griefer .event-detail-item,
+body.theme-griefer .timeline-section,
+body.theme-griefer .countdown-wrapper,
+body.theme-griefer .countdown-box,
+body.theme-griefer .scripture-card,
+body.theme-griefer .theme-banner {
+    background: linear-gradient(160deg, rgba(16, 0, 0, 0.95), rgba(0, 0, 0, 0.98)) !important;
+    border-color: #ffffff !important;
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.95), 0 0 26px rgba(204, 0, 0, 0.5) !important;
+}
+
+body.theme-griefer .wave,
+body.theme-griefer .crest {
+    filter: hue-rotate(150deg) saturate(2) brightness(0.95) drop-shadow(0 0 8px rgba(204, 0, 0, 0.9)) !important;
+}
+
+body.theme-griefer .night-sky-canvas {
+    opacity: 1 !important;
+}
+
+body.grief-highlights-active .site-navbar,
+body.grief-highlights-active .synopsis-card,
+body.grief-highlights-active .side-panel,
+body.grief-highlights-active .vip-modal-card,
+body.grief-highlights-active .credits-modal-card,
+body.grief-highlights-active .codex-modal-card {
+    border-color: #ffffff !important;
+    box-shadow: 0 0 24px rgba(204, 0, 0, 0.65), inset 0 0 16px rgba(204, 0, 0, 0.25) !important;
+}
+
+body.grief-highlights-active #searchInput,
+body.grief-highlights-active .filter-btn.active,
+body.grief-highlights-active .faction-btn.active,
+body.grief-highlights-active .story-pill,
+body.grief-highlights-active .theme-banner,
+body.grief-highlights-active .scripture-card,
+body.grief-highlights-active .countdown-wrapper,
+body.grief-highlights-active .burj-elevator-hud,
+body.grief-highlights-active button.theme-mode-pill,
+body.grief-highlights-active .settings-hub-btn,
+body.grief-highlights-active #afcs-arcade-dock-btn,
+body.grief-highlights-active #afcs-shop-dock-btn {
+    border-color: #ffffff !important;
+    box-shadow: 0 0 16px rgba(204, 0, 0, 0.75), 0 0 6px rgba(255, 255, 255, 0.4) !important;
+}
+
+body.grief-highlights-active .PeoplePics:not(.is-filtered-out):not([data-role="Teacher"]) {
+    border-color: #ffffff !important;
+    box-shadow: 0 0 18px rgba(204, 0, 0, 0.75), 0 0 6px rgba(255, 255, 255, 0.35) !important;
+}
+
+body.grief-highlights-active .PeoplePics:not([data-role="Teacher"])::before {
+    border-color: #ffffff !important;
+    box-shadow: 0 0 26px rgba(204, 0, 0, 0.95) !important;
+}
+
+body.grief-highlights-active .scroll-progress-bar {
+    background: linear-gradient(90deg, #000000, #cc0000, #ffffff) !important;
+    filter: drop-shadow(0 2px 8px rgba(204, 0, 0, 0.95)) !important;
+}
+
+body.grief-highlights-active .center-text h1 {
+    filter: drop-shadow(0 0 16px rgba(204, 0, 0, 0.75)) drop-shadow(0 2px 10px rgba(255, 255, 255, 0.35)) !important;
+}
+.theme-mode-pill.is-griefer,
+button.theme-mode-pill.is-griefer {
+    border-color: #ffffff !important;
+    background: linear-gradient(135deg, rgba(16, 0, 0, 0.96), rgba(153, 0, 0, 0.88)) !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 18px rgba(204, 0, 0, 0.85), 0 0 10px rgba(255, 255, 255, 0.45) !important;
+}

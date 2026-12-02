@@ -1,0 +1,74 @@
+body.theme-red,
+body.theme-red *,
+body.theme-reactor,
+body.theme-reactor *,
+body.theme-mischievous,
+body.theme-mischievous * {
+    cursor: none !important;
+}
+body.theme-yellow,
+body.theme-yellow *,
+body.theme-curious,
+body.theme-curious *,
+body.search-fx-cornerstone,
+body.search-fx-cornerstone * {
+    cursor: none !important;
+}
+body.theme-murderdrones,
+body.theme-murderdrones * {
+    cursor: none !important;
+}
+body.party-mode,
+body.party-mode * {
+    cursor: none !important;
+}
+body:not(.theme-griefer):not(.theme-hamilton):not(.theme-epic):not(.theme-doomsday):not(.theme-faithian):not(.theme-red):not(.theme-reactor):not(.theme-yellow):not(.theme-curious):not(.search-fx-cornerstone):not(.theme-murderdrones):not(.party-mode),
+body:not(.theme-griefer):not(.theme-hamilton):not(.theme-epic):not(.theme-doomsday):not(.theme-faithian):not(.theme-red):not(.theme-reactor):not(.theme-yellow):not(.theme-curious):not(.search-fx-cornerstone):not(.theme-murderdrones):not(.party-mode) * {
+    cursor: none !important;
+}
+body.theme-griefer,
+body.theme-griefer * {
+    cursor: none !important;
+}
+body.afcs-ui-hidden .settings-hub-btn,
+body.afcs-ui-hidden .settings-hub-popover,
+body.afcs-ui-hidden .theme-dropdown-wrap,
+body.afcs-ui-hidden .theme-mode-pill,
+body.afcs-ui-hidden .burj-elevator-hud,
+body.afcs-ui-hidden #afcs-quick-dock,
+body.afcs-ui-hidden #afcs-equipped-title-pill,
+body.afcs-ui-hidden .codex-tracker-btn,
+body.afcs-ui-hidden .freedom-tracker,
+body.afcs-ui-hidden #shortcutHelpBtn,
+body.afcs-ui-hidden .back-to-top-btn,
+body.afcs-ui-hidden .pitch-bar,
+body.afcs-ui-hidden .site-navbar {
+    opacity: 0 !important;
+    pointer-events: none !important;
+    visibility: hidden !important;
+    transition: opacity 0.2s ease !important;
+}
+#nDroneSecretWrapper.reveal-on-scroll .PeoplePics,
+#nDroneSecretWrapper.reveal-on-scroll .portrait-role-pip,
+.PersonWrapper[data-no-reveal="true"].reveal-on-scroll .PeoplePics,
+.PersonWrapper[data-no-reveal="true"].reveal-on-scroll .portrait-role-pip {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease !important;
+}
+body.theme-griefer:not(.afcs-ui-hidden) .doggie-ufo-jumper {
+    display: inline-flex;
+}
+body.shop-tcg-foil-sleeves .tcg-card:not(.is-locked)::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: linear-gradient(125deg, rgba(255, 0, 221, 0.22), rgba(56, 189, 248, 0.25), rgba(250, 204, 21, 0.28), rgba(168, 85, 247, 0.22));
+    mix-blend-mode: screen;
+    pointer-events: none;
+}
+body.shop-tcg-foil-sleeves .tcg-card:not(.is-locked) {
+    border-color: #fde047 !important;
+    box-shadow: 0 0 18px rgba(250, 204, 21, 0.65), 0 0 28px rgba(56, 189, 248, 0.45) !important;
+}

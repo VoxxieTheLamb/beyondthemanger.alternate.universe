@@ -1,0 +1,149 @@
+[data-role="Teacher"], .panel-badge.teacher {
+    --role-color: var(--role-teacher-text);
+    --role-aura: var(--role-teacher-aura);
+    --badge-text: #050515;
+}
+[data-role="Class President"], .panel-badge.class-president {
+    --role-color: var(--role-president-text);
+    --role-aura: var(--role-president-aura);
+    --badge-text: #050515;
+}
+[data-role="Vice President"], .panel-badge.vice-president {
+    --role-color: var(--role-vice-president-text);
+    --role-aura: var(--role-vice-president-aura);
+    --badge-text: #050515;
+}
+[data-role="Secretary"], .panel-badge.secretary {
+    --role-color: var(--role-secretary-text);
+    --role-aura: var(--role-secretary-aura);
+    --badge-text: #050515;
+}
+[data-role="Vice Secretary"], .panel-badge.vice-secretary {
+    --role-color: var(--role-v-secretary-text);
+    --role-aura: var(--role-v-secretary-aura);
+    --badge-text: #050515;
+}
+[data-role="Treasurer"], .panel-badge.treasurer {
+    --role-color: var(--role-treasurer-text);
+    --role-aura: var(--role-treasurer-aura);
+    --badge-text: #050515;
+}
+[data-role="Auditor"], .panel-badge.auditor {
+    --role-color: var(--role-auditor-text);
+    --role-aura: var(--role-auditor-aura);
+    --badge-text: #050515;
+}
+[data-role="Presidential Advisor"], .panel-badge.presidential-advisor {
+    --role-color: var(--role-PresAdvisor-text);
+    --role-aura: var(--role-PresAdvisor-aura);
+    --badge-text: #050515;
+}
+[data-role="Class Director"], [data-role="Director"], [data-role="Directors"],
+.panel-badge.class-director, .panel-badge.director, .panel-badge.directors {
+    --role-color: var(--role-director-text);
+    --role-aura: var(--role-director-aura);
+    --badge-text: #050515;
+}
+[data-role="Actor"], [data-role="Cast"],
+.panel-badge.actor, .panel-badge.cast {
+    --role-color: var(--role-actor-text);
+    --role-aura: var(--role-actor-aura);
+    --badge-text: #050515;
+}
+[data-role="Tech Team"], .panel-badge.tech-team {
+    --role-color: var(--role-tech-team-text);
+    --role-aura: var(--role-tech-team-aura);
+    --badge-text: #050515;
+}
+[data-role="Research Team"], .panel-badge.research-team {
+    --role-color: var(--role-research-team-text);
+    --role-aura: var(--role-research-team-aura);
+    --badge-text: #050515;
+}
+[data-role="Props Team"], .panel-badge.props-team {
+    --role-color: var(--role-props-team-text);
+    --role-aura: var(--role-props-team-aura);
+    --badge-text: #050515;
+}
+[data-role="Costume Team"], .panel-badge.costume-team {
+    --role-color: var(--role-costume-team-text);
+    --role-aura: var(--role-costume-team-aura);
+    --badge-text: #050515;
+}
+[data-role="Script Team"], .panel-badge.script-team {
+    --role-color: var(--role-script-team-text);
+    --role-aura: var(--role-script-team-aura);
+    --badge-text: #050515;
+}
+[data-role="Shadow Team"], .panel-badge.shadow-team {
+    --role-color: var(--role-shadow-team-text);
+    --role-aura: var(--role-shadow-team-aura);
+    --badge-text: #050515;
+}
+[data-role="Student"], .panel-badge.student {
+    --role-color: var(--role-student-text);
+    --role-aura: var(--role-student-aura);
+    --badge-text: #050515;
+}
+.PeoplePics.active {
+    transform: scale(1.05);
+    z-index: 5;
+    border-color: var(--role-color, var(--role-student-text)) !important;
+    box-shadow: 0 0 20px var(--role-aura, var(--role-student-aura)) !important;
+}
+.PeoplePics[data-role="Teacher"] {
+    border-color: rgba(255, 42, 95, 0.65);
+    box-shadow: 0 0 14px rgba(225, 29, 72, 0.45);
+}
+.PeoplePics[data-role="Teacher"]:not(.active):not(.is-filtered-out) {
+    box-shadow: 0 0 calc(32px * var(--grav) + 12px) rgba(255, 42, 95, calc(0.45 + 0.55 * var(--grav)));
+    border-color: rgba(255, 42, 95, calc(0.65 + 0.35 * var(--grav)));
+}
+.PeoplePics.active[data-role="Teacher"] {
+    position: relative;
+    border-width: 3px !important;
+    border-color: #ff2a5f !important;
+    z-index: 2;
+    animation: sir-sun-pulse 2s ease-in-out infinite !important;
+}
+.PeoplePics.active[data-filter="officer"] {
+    border-width: 3px !important;
+    animation: officer-aura-pulse 2.2s ease-in-out infinite !important;
+}
+.PersonWrapper[data-has-sun="true"] {
+    z-index: 1;
+    transition: z-index 0s linear 0.85s;
+}
+.PersonWrapper[data-has-sun="true"].sir-sun-active {
+    z-index: 8;
+    transition: z-index 0s linear 0s;
+}
+.PersonWrapper[data-has-sun="true"]::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 110px;
+    height: 110px;
+    opacity: 0;
+    transform: translate(-50%, -50%) rotate(0deg);
+    border-radius: 50%;
+    background: repeating-conic-gradient(from 0deg, rgba(255, 42, 95, 0.2) 0deg 8deg, transparent 8deg 24deg);
+    -webkit-mask-image: radial-gradient(circle, rgba(0, 0, 0, 1) 18%, rgba(0, 0, 0, 0.55) 45%, rgba(0, 0, 0, 0) 72%);
+    mask-image: radial-gradient(circle, rgba(0, 0, 0, 1) 18%, rgba(0, 0, 0, 0.55) 45%, rgba(0, 0, 0, 0) 72%);
+    pointer-events: none;
+    z-index: -1;
+    transition: width 0.85s cubic-bezier(0.22, 1, 0.36, 1), height 0.85s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.15s linear 0.7s;
+    animation: sir-sun-spin 22s linear infinite;
+}
+.PersonWrapper[data-has-sun="true"].sir-sun-active::before {
+    width: 560px;
+    height: 560px;
+    opacity: 1;
+    transition: width 0.85s cubic-bezier(0.22, 1, 0.36, 1), height 0.85s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.15s linear 0s;
+}
+[data-role="Guest Legend"], .panel-badge.guest-legend {
+    --role-color: #facc15;
+    --role-aura: rgba(168, 85, 247, 0.9);
+    --badge-text: #050515;
+}

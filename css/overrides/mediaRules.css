@@ -1,0 +1,461 @@
+@media print {
+    html, body {
+        background: #ffffff !important;
+        color: #111827 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        zoom: 0.72;
+    }
+    .wavy-frame,
+    .site-navbar,
+    .key-tracker,
+    .shortcut-help-btn,
+    .audio-toggle-btn,
+    .wave-toggle-btn,
+    .theme-mode-pill,
+    .pitch-bar,
+    .scroll-progress-bar,
+    .search-wrapper,
+    .filter-bar,
+    .faction-bar,
+    .alpha-jump-bar,
+    .active-reset-pill,
+    .badge-legend-strip,
+    .back-to-top-btn,
+    .freedom-tracker,
+    .burj-elevator-hud,
+    .calendar-save-btn,
+    .floorplan-toggle-btn,
+    .fp-reader-btn,
+    .fp-mobile-tip,
+    .lebron-led-scoreboard,
+    .lebron-hero-hoop,
+    .reactor-guess-box,
+    #spotlightBtn,
+    #openPlaybillBtn,
+    .side-panel,
+    .panel-overlay,
+    .vip-modal-overlay,
+    .video,
+    .bottom-item,
+    .zerotwo-companion-wrap,
+    .center + h1,
+    body .main-content-layout > .center {
+        display: none !important;
+    }
+    .Title {
+        display: block !important;
+        min-height: auto !important;
+        padding: 8px 0 4px 0 !important;
+    }
+    .center-text {
+        padding: 0 !important;
+        text-align: center !important;
+    }
+    .center-text h1 {
+        font-size: 1.85rem !important;
+        margin: 0 0 4px 0 !important;
+        background: none !important;
+        -webkit-text-fill-color: #0f172a !important;
+        color: #0f172a !important;
+        filter: none !important;
+    }
+    .center-text h2,
+    .subtitle-main {
+        font-size: 1rem !important;
+        background: none !important;
+        -webkit-text-fill-color: #334155 !important;
+        color: #334155 !important;
+        filter: none !important;
+    }
+    .synopsis-section {
+        padding: 6px 0 !important;
+    }
+    .synopsis-card {
+        padding: 18px 20px !important;
+    }
+    .scripture-actions {
+        display: none !important;
+    }
+    .synopsis-card,
+    .story-stat,
+    .theme-banner,
+    .scripture-card,
+    .event-detail-item,
+    .timeline-section,
+    .countdown-wrapper,
+    .countdown-box {
+        background: #f8fafc !important;
+        color: #0f172a !important;
+        border: 1px solid #cbd5e1 !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+    }
+    .synopsis-heading,
+    .synopsis-tagline,
+    .synopsis-story,
+    .stat-value,
+    .detail-value,
+    .theme-quote,
+    .scripture-text,
+    .scripture-ref,
+    .scripture-header,
+    .countdown-num,
+    .tl-label {
+        color: #0f172a !important;
+        text-shadow: none !important;
+    }
+    .PeoplePics {
+        border-color: #94a3b8 !important;
+        box-shadow: none !important;
+        background: #f1f5f9 !important;
+    }
+    .PeoplePics .overlay-text {
+        opacity: 1 !important;
+        background: rgba(15, 23, 42, 0.85) !important;
+        color: #ffffff !important;
+    }
+    .monogram-avatar {
+        background: #e2e8f0 !important;
+        color: #0f172a !important;
+        text-shadow: none !important;
+        border: 1px solid #94a3b8 !important;
+    }
+    .portrait-role-pip {
+        background: #ffffff !important;
+        box-shadow: none !important;
+    }
+    .reveal-on-scroll,
+    .PersonWrapper.reveal-on-scroll .PeoplePics,
+    .PersonWrapper.reveal-on-scroll .portrait-role-pip {
+        opacity: 1 !important;
+        transform: none !important;
+        filter: none !important;
+    }
+}
+@media (max-width: 600px) {
+    .feedback-row {
+        grid-template-columns: 1fr;
+    }
+}
+@media (min-width: 769px) {
+    .PersonWrapper {
+        max-width: 180px;
+        width: 100%;
+        justify-self: center;
+    }
+
+    body.panel-is-open[data-panel-dock="center"] .People,
+    body.panel-is-open[data-panel-dock="bottom"] .People {
+        grid-template-columns: repeat(var(--split-cols, 2), minmax(115px, 1fr)) var(--split-gap, 560px) repeat(var(--split-cols, 2), minmax(115px, 1fr));
+    }
+
+    body.panel-is-open[data-panel-dock="bottom"] .main-content-layout {
+        padding-bottom: 140px;
+    }
+    body.panel-is-open[data-panel-dock="center"].has-custom-drop .People {
+        grid-template-columns: var(--drop-grid-template);
+    }
+}
+@media (max-width: 768px) {
+    body {
+        padding: 28px 14px;
+    }
+    body.panel-is-open .main-content-layout,
+    body.panel-is-open[data-panel-dock="right"] .main-content-layout,
+    body.panel-is-open[data-panel-dock="left"] .main-content-layout {
+        width: 100%;
+        margin-left: 0;
+    }
+    .side-panel,
+    .side-panel[data-dock="right"],
+    .side-panel[data-dock="left"] {
+        width: 100%;
+        padding: 60px 20px 30px 20px;
+    }
+    .side-panel,
+    .side-panel[data-dock="right"] {
+        right: -100%;
+    }
+    .side-panel[data-dock="right"].active {
+        right: 0;
+    }
+    .side-panel[data-dock="left"] {
+        left: -100%;
+    }
+    .side-panel[data-dock="left"].active {
+        left: 0;
+    }
+    .countdown-grid {
+        gap: 6px;
+    }
+    .PersonWrapper,
+    .PeoplePics,
+    .PeoplePics img {
+        width: 115px;
+        height: 115px;
+    }
+    .PersonWrapper {
+        margin: 0 auto;
+    }
+    .monogram-avatar {
+        font-size: 24px;
+    }
+    .portrait-role-pip {
+        width: 22px;
+        height: 22px;
+        font-size: 11px;
+    }
+    .filter-btn {
+        min-width: auto;
+        height: 36px;
+        padding: 0 14px;
+        font-size: 13px;
+    }
+    .site-navbar,
+    body.panel-is-open .site-navbar,
+    body.panel-is-open[data-panel-dock="right"] .site-navbar,
+    body.panel-is-open[data-panel-dock="left"] .site-navbar {
+        top: 10px;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        width: calc(100% - 20px);
+        padding: 8px 14px;
+    }
+
+    .burj-elevator-hud {
+        top: 114px !important;
+        left: 12px !important;
+        z-index: 89 !important; /* Keeps it behind .settings-hub-popover (z-index: 105) */
+    }
+    .nav-links {
+        display: none;
+    }
+    .Title {
+        padding-top: 70px;
+    }
+    .settings-hub-btn {
+        top: 68px !important;
+        left: 12px !important;
+        width: 38px !important;
+        height: 38px !important;
+        font-size: 18px !important;
+    }
+    .settings-hub-popover {
+        top: 114px !important;
+        left: 12px !important;
+    }
+    button.theme-mode-pill,
+    .theme-mode-pill {
+        top: 68px !important;
+        left: 56px !important;
+        height: 38px !important;
+        padding: 0 12px !important;
+        font-size: 11.5px !important;
+    }
+    .faq-section,
+    .feedback-section {
+        display: none !important;
+    }
+}
+@media (max-width: 640px) {
+    .compare-grid {
+        grid-template-columns: 1fr;
+    }
+    .compare-vs-wrap {
+        flex-direction: row;
+    }
+    .fp-mobile-tip {
+        display: block;
+    }
+    .fp-blueprint,
+    .fp-court-grid,
+    .fp-bottom-strip {
+        grid-template-columns: 1fr;
+        min-width: 0;
+    }
+    .fp-main-area,
+    .fp-center-column {
+        min-width: 0;
+    }
+    .fp-top-strip,
+    .fp-right-sidebar {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 6px;
+        min-width: 0;
+    }
+    .fp-top-strip .fp-zone:last-child,
+    .fp-right-sidebar .fp-zone:last-child {
+        grid-column: span 2;
+    }
+    .fp-zone {
+        font-size: 11px;
+        padding: 8px 6px;
+        min-width: 0;
+        word-break: break-word;
+    }
+}
+@media (max-width: 600px) {
+    .timeline-track-wrap {
+        padding: 64px 20px 68px 20px;
+    }
+    .tl-label {
+        width: 82px;
+        font-size: 9px;
+    }
+}
+@media (max-width: 520px) {
+    .playbill-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .reactor-options {
+        grid-template-columns: 1fr;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .wave,
+    .crest {
+        animation: none;
+    }
+    .reveal-on-scroll,
+    .side-panel,
+    .PeoplePics {
+        transition: none;
+    }
+}
+@media print {
+    html, body {
+        background: #ffffff !important;
+        color: #111827 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        zoom: 0.72;
+    }
+    .wavy-frame,
+    .site-navbar,
+    .key-tracker,
+    .shortcut-help-btn,
+    .audio-toggle-btn,
+    .wave-toggle-btn,
+    .theme-mode-pill,
+    .pitch-bar,
+    .scroll-progress-bar,
+    .search-wrapper,
+    .filter-bar,
+    .faction-bar,
+    .alpha-jump-bar,
+    .active-reset-pill,
+    .badge-legend-strip,
+    .back-to-top-btn,
+    .freedom-tracker,
+    .burj-elevator-hud,
+    .calendar-save-btn,
+    .floorplan-toggle-btn,
+    .fp-reader-btn,
+    .fp-mobile-tip,
+    .lebron-led-scoreboard,
+    .lebron-hero-hoop,
+    .reactor-guess-box,
+    #spotlightBtn,
+    #openPlaybillBtn,
+    .side-panel,
+    .panel-overlay,
+    .vip-modal-overlay,
+    .video,
+    .bottom-item,
+    .zerotwo-companion-wrap,
+    .center + h1,
+    body .main-content-layout > .center {
+        display: none !important;
+    }
+    .Title {
+        display: block !important;
+        min-height: auto !important;
+        padding: 8px 0 4px 0 !important;
+    }
+    .center-text {
+        padding: 0 !important;
+        text-align: center !important;
+    }
+    .center-text h1 {
+        font-size: 1.85rem !important;
+        margin: 0 0 4px 0 !important;
+        background: none !important;
+        -webkit-text-fill-color: #0f172a !important;
+        color: #0f172a !important;
+        filter: none !important;
+    }
+    .center-text h2,
+    .subtitle-main {
+        font-size: 1rem !important;
+        background: none !important;
+        -webkit-text-fill-color: #334155 !important;
+        color: #334155 !important;
+        filter: none !important;
+    }
+    .synopsis-section {
+        padding: 6px 0 !important;
+    }
+    .synopsis-card {
+        padding: 18px 20px !important;
+    }
+    .scripture-actions {
+        display: none !important;
+    }
+    .synopsis-card,
+    .story-stat,
+    .theme-banner,
+    .scripture-card,
+    .event-detail-item,
+    .timeline-section,
+    .countdown-wrapper,
+    .countdown-box {
+        background: #f8fafc !important;
+        color: #0f172a !important;
+        border: 1px solid #cbd5e1 !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+    }
+    .synopsis-heading,
+    .synopsis-tagline,
+    .synopsis-story,
+    .stat-value,
+    .detail-value,
+    .theme-quote,
+    .scripture-text,
+    .scripture-ref,
+    .scripture-header,
+    .countdown-num,
+    .tl-label {
+        color: #0f172a !important;
+        text-shadow: none !important;
+    }
+    .PeoplePics {
+        border-color: #94a3b8 !important;
+        box-shadow: none !important;
+        background: #f1f5f9 !important;
+    }
+    .PeoplePics .overlay-text {
+        opacity: 1 !important;
+        background: rgba(15, 23, 42, 0.85) !important;
+        color: #ffffff !important;
+    }
+    .monogram-avatar {
+        background: #e2e8f0 !important;
+        color: #0f172a !important;
+        text-shadow: none !important;
+        border: 1px solid #94a3b8 !important;
+    }
+    .portrait-role-pip {
+        background: #ffffff !important;
+        box-shadow: none !important;
+    }
+    .reveal-on-scroll,
+    .PersonWrapper.reveal-on-scroll .PeoplePics,
+    .PersonWrapper.reveal-on-scroll .portrait-role-pip {
+        opacity: 1 !important;
+        transform: none !important;
+        filter: none !important;
+    }
+}

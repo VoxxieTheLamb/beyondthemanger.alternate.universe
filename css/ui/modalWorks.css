@@ -1,0 +1,186 @@
+.vip-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 15, 0.85);
+    backdrop-filter: blur(6px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 10001;
+    padding: 16px;
+}
+.vip-modal-overlay.active {
+    display: flex;
+}
+.vip-modal-card {
+    position: relative;
+    width: 100%;
+    max-width: 460px;
+    background: #050a23;
+    border: 2px solid #facc15;
+    border-radius: 20px;
+    padding: 32px 24px;
+    text-align: center;
+    box-shadow: 0 0 40px rgba(250, 204, 21, 0.4);
+    animation: popIn 0.3s ease;
+}
+.vip-close-btn {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 26px;
+    cursor: pointer;
+}
+.vip-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: rgba(250, 204, 21, 0.15);
+    border: 1px solid #facc15;
+    color: #facc15;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+.vip-modal-card h2 {
+    margin: 0 0 12px 0;
+    color: #ffffff;
+    font-size: 1.5rem;
+}
+.vip-desc {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+.vip-secret-box {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px dashed rgba(56, 189, 248, 0.5);
+    border-radius: 12px;
+    padding: 12px;
+    font-size: 13px;
+    color: #93c5fd;
+    margin-bottom: 16px;
+}
+.vip-secret-box code {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 2px 6px;
+    border-radius: 4px;
+    color: #facc15;
+}
+.vip-footer-note {
+    margin: 0;
+    font-size: 13px;
+    font-weight: bold;
+    color: #facc15;
+}
+.shortcut-card {
+    border-color: rgba(56, 189, 248, 0.65);
+    box-shadow: 0 0 40px rgba(0, 153, 255, 0.35);
+}
+.shortcut-card .vip-badge {
+    background: rgba(56, 189, 248, 0.15);
+    border-color: #38bdf8;
+    color: #38bdf8;
+}
+.shortcut-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 16px;
+    text-align: left;
+}
+.shortcut-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 14px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.9);
+}
+.shortcut-row kbd {
+    background: rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba(56, 189, 248, 0.5);
+    border-radius: 6px;
+    padding: 3px 8px;
+    font-family: monospace;
+    font-size: 12px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+.credits-trigger-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 46px;
+    padding: 0 18px;
+    border-radius: 999px;
+    background: rgba(56, 189, 248, 0.12);
+    border: 1px solid rgba(56, 189, 248, 0.45);
+    color: #bae6fd;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.4px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+}
+.credits-trigger-btn:hover {
+    background: rgba(56, 189, 248, 0.25);
+    border-color: #38bdf8;
+    color: #ffffff;
+    box-shadow: 0 0 18px rgba(56, 189, 248, 0.45);
+    transform: translateY(-2px);
+}
+.credits-modal-card {
+    max-width: 560px;
+    max-height: 82vh;
+    overflow-y: auto;
+    border-color: rgba(56, 189, 248, 0.65);
+    text-align: left;
+}
+.credits-modal-header {
+    text-align: center;
+    margin-bottom: 18px;
+}
+.credits-group {
+    margin-bottom: 16px;
+    padding: 12px 14px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+}
+.credits-group h4 {
+    margin: 0 0 8px 0;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #38bdf8;
+}
+.credits-entry {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 4px 0;
+    font-size: 13px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+.credits-entry:last-child {
+    border-bottom: none;
+}
+.credits-person {
+    color: #ffffff;
+    font-weight: 600;
+}
+.credits-role-label {
+    color: rgba(255, 255, 255, 0.65);
+    text-align: right;
+}

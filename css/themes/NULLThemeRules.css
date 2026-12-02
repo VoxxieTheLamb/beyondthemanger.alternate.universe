@@ -1,0 +1,283 @@
+.solver-hex-cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 50px;
+    height: 50px;
+    color: #facc15;
+    pointer-events: none;
+    z-index: 1000000;
+    opacity: 0;
+    filter: drop-shadow(0 0 8px rgba(250, 204, 21, 0.95)) drop-shadow(0 0 16px rgba(250, 204, 21, 0.6));
+    transition: opacity 0.15s ease, color 0.2s ease, filter 0.2s ease;
+}
+.solver-hex-cursor.is-visible {
+    opacity: 1;
+}
+.solver-hex-cursor.is-uzi {
+    color: #c084fc;
+    filter: drop-shadow(0 0 8px rgba(192, 132, 252, 0.95)) drop-shadow(0 0 16px rgba(168, 85, 247, 0.7));
+}
+.solver-hex-cursor svg {
+    animation: solverSlowSpin 9s linear infinite;
+}
+.solver-hex-cursor.is-executing svg {
+    transform: scale(1.24) rotate(60deg);
+    filter: drop-shadow(0 0 14px #ffffff);
+    transition: transform 0.1s ease;
+}
+body.theme-murderdrones .PeoplePics:not([data-role="Teacher"])::before {
+    box-shadow: 0 0 26px rgba(250, 204, 21, 0.85);
+    border-color: #c084fc;
+}
+body.theme-murderdrones::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    background: radial-gradient(circle at 50% 16%, rgba(250, 204, 21, 0.22) 0%, rgba(168, 85, 247, 0.14) 44%, transparent 74%);
+    animation: solver-core-pulse 3.1s ease-in-out infinite alternate;
+}
+
+body.theme-murderdrones::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    background: repeating-linear-gradient(
+    to bottom,
+    rgba(250, 204, 21, 0.035) 0px,
+    rgba(250, 204, 21, 0.035) 1px,
+    transparent 1px,
+    transparent 4px
+    );
+    box-shadow: inset 0 0 160px rgba(250, 204, 21, 0.45), inset 0 0 75px rgba(168, 85, 247, 0.35);
+    animation: curious-light-breathe 3.6s ease-in-out infinite;
+    will-change: opacity;
+}
+
+body.theme-murderdrones.solver-uzi-mode::before {
+    background: radial-gradient(circle at 50% 16%, rgba(192, 132, 252, 0.28) 0%, rgba(168, 85, 247, 0.16) 44%, transparent 74%);
+}
+
+body.theme-murderdrones.solver-uzi-mode::after {
+    box-shadow: inset 0 0 165px rgba(168, 85, 247, 0.65), inset 0 0 75px rgba(192, 132, 252, 0.4);
+}
+
+body.theme-murderdrones .night-sky-canvas,
+body.theme-epic .night-sky-canvas,
+body.theme-hamilton .night-sky-canvas,
+body.theme-doomsday .night-sky-canvas,
+body.party-mode .night-sky-canvas,
+body.search-fx-cornerstone .night-sky-canvas,
+body.theme-red .night-sky-canvas,
+body:not(.theme-red):not(.party-mode):not(.theme-doomsday):not(.theme-faithian):not(.theme-hamilton):not(.theme-epic):not(.theme-murderdrones) .night-sky-canvas {
+    opacity: 1;
+}
+.solver-null-sphere {
+    position: fixed;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #000000 54%, #facc15 68%, #c084fc 84%, transparent 100%);
+    box-shadow: 0 0 24px rgba(250, 204, 21, 0.9), 0 0 44px rgba(168, 85, 247, 0.75);
+    color: #fef08a;
+    font-family: monospace;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translate(-50%, -50%) scale(0.2);
+    pointer-events: none;
+    z-index: 10011;
+    animation: solver-null-implode 0.72s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.solver-null-sphere.is-mega {
+    width: 170px;
+    height: 170px;
+    font-size: 16px;
+}
+.solver-context-menu {
+    position: fixed;
+    min-width: 245px;
+    padding: 6px;
+    border-radius: 12px;
+    background: rgba(9, 9, 13, 0.97);
+    border: 1.5px solid #facc15;
+    box-shadow: 0 14px 38px rgba(0, 0, 0, 0.95), 0 0 24px rgba(250, 204, 21, 0.45), inset 0 0 14px rgba(168, 85, 247, 0.22);
+    font-family: monospace;
+    font-size: 12px;
+    color: #fef9c3;
+    z-index: 10025;
+    user-select: none;
+    animation: popIn 0.14s ease-out;
+}
+body.theme-murderdrones.solver-uzi-mode .solver-context-menu {
+    border-color: #c084fc;
+    box-shadow: 0 14px 38px rgba(0, 0, 0, 0.95), 0 0 24px rgba(192, 132, 252, 0.55);
+}
+.solver-ctx-header {
+    padding: 6px 10px;
+    font-size: 10.5px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    color: #facc15;
+    border-bottom: 1px solid rgba(250, 204, 21, 0.25);
+    margin-bottom: 4px;
+    display: flex;
+    justify-content: space-between;
+}
+body.theme-murderdrones.solver-uzi-mode .solver-ctx-header {
+    color: #e9d5ff;
+    border-bottom-color: rgba(192, 132, 252, 0.3);
+}
+.solver-ctx-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    padding: 7px 10px;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: background-color 0.12s ease, color 0.12s ease;
+}
+.solver-ctx-item:hover {
+    background: rgba(250, 204, 21, 0.2);
+    color: #ffffff;
+}
+body.theme-murderdrones.solver-uzi-mode .solver-ctx-item:hover {
+    background: rgba(192, 132, 252, 0.24);
+}
+.solver-ctx-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.solver-ctx-glyph {
+    color: #facc15;
+    font-weight: 900;
+}
+body.theme-murderdrones.solver-uzi-mode .solver-ctx-glyph {
+    color: #c084fc;
+}
+.solver-ctx-key {
+    font-size: 10px;
+    color: rgba(255, 255, 255, 0.48);
+}
+.solver-ctx-sep {
+    height: 1px;
+    background: rgba(250, 204, 21, 0.2);
+    margin: 5px 6px;
+}
+.theme-mode-pill.is-murderdrones {
+    border-color: #facc15;
+    background: linear-gradient(135deg, rgba(9, 9, 11, 0.96), rgba(88, 28, 135, 0.85));
+    color: #fde047;
+    box-shadow: 0 0 18px rgba(250, 204, 21, 0.75), 0 0 26px rgba(192, 132, 252, 0.55);
+}
+.theme-announce-banner.is-murderdrones {
+    background: linear-gradient(135deg, rgba(9, 9, 11, 0.97), rgba(59, 7, 100, 0.95));
+    border-color: #facc15;
+    color: #fde047;
+    font-family: monospace;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.95), 0 0 28px rgba(250, 204, 21, 0.75);
+}
+body.theme-murderdrones {
+    background: linear-gradient(180deg, rgba(9, 9, 11, 0.65) 0%, rgba(18, 6, 28, 0.86) 100%),
+    url('../../otherpics/murderdrones.jpg') center center / cover no-repeat fixed,
+    radial-gradient(circle at 50% 15%, rgba(250, 204, 21, 0.25) 0%, rgba(168, 85, 247, 0.24) 42%, rgba(9, 9, 11, 1) 76%),
+    #09090b !important;
+    box-shadow: inset 0 0 150px rgba(250, 204, 21, 0.25), inset 0 0 80px rgba(168, 85, 247, 0.22);
+}
+body.theme-murderdrones .center-text h1 {
+    background: linear-gradient(180deg, #fef08a 25%, #facc15 65%, #c084fc 100%) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text;
+    -webkit-text-fill-color: transparent !important;
+    filter: drop-shadow(0 4px 20px rgba(250, 204, 21, 0.6)) !important;
+}
+body.theme-murderdrones #searchInput {
+    border-color: #facc15 !important;
+    background-color: rgba(9, 9, 11, 0.92) !important;
+    box-shadow: 0 0 22px rgba(250, 204, 21, 0.85), 0 0 32px rgba(192, 132, 252, 0.5) !important;
+}
+body.theme-murderdrones .PeoplePics:not(.active):not(.is-filtered-out):not([data-role="Teacher"]) {
+    box-shadow: 0 0 calc(26px * var(--grav)) rgba(250, 204, 21, calc(0.85 * var(--grav))) !important;
+    border-color: rgba(192, 132, 252, calc(0.35 + 0.65 * var(--grav))) !important;
+}
+body.theme-murderdrones .scroll-progress-bar {
+    background: linear-gradient(90deg, #09090b, #facc15, #c084fc) !important;
+    filter: drop-shadow(0 2px 8px rgba(250, 204, 21, 0.95)) !important;
+}
+body.theme-murderdrones .wave,
+body.theme-murderdrones .crest {
+    filter: hue-rotate(195deg) saturate(1.7) brightness(1.1);
+}
+body.theme-murderdrones .burj-elevator-hud {
+    border-color: rgba(250, 204, 21, 0.7) !important;
+    color: #fde047 !important;
+}
+body.theme-murderdrones .site-navbar,
+body.theme-murderdrones .synopsis-card {
+    background: linear-gradient(160deg, rgba(14, 14, 18, 0.94), rgba(28, 10, 44, 0.96)) !important;
+    border-color: rgba(250, 204, 21, 0.55) !important;
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.9), 0 0 26px rgba(192, 132, 252, 0.25) !important;
+}
+.theme-announce-banner.is-solver-censor {
+    background: linear-gradient(135deg, rgba(127, 29, 29, 0.98), rgba(9, 9, 11, 0.98)) !important;
+    border-color: #ef4444 !important;
+    color: #fca5a5 !important;
+    box-shadow: 0 0 34px rgba(239, 68, 68, 0.95), 0 0 60px rgba(250, 204, 21, 0.65) !important;
+    animation: solver-censor-shake 0.12s infinite, manga-pop 3.2s cubic-bezier(0.22, 1, 0.36, 1) forwards !important;
+}
+.theme-announce-banner.is-solver-fixed {
+    background: linear-gradient(135deg, rgba(9, 9, 11, 0.97), rgba(88, 28, 135, 0.95)) !important;
+    border-color: #facc15 !important;
+    color: #fef08a !important;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.95), 0 0 30px rgba(250, 204, 21, 0.85) !important;
+}
+body.theme-murderdrones {
+    background: linear-gradient(180deg, rgba(9, 9, 11, 0.65) 0%, rgba(18, 6, 28, 0.86) 100%),
+    url('../../otherpics/murderdrones.jpg') center center / cover no-repeat fixed,
+    radial-gradient(circle at 50% 15%, rgba(250, 204, 21, 0.25) 0%, rgba(168, 85, 247, 0.24) 42%, rgba(9, 9, 11, 1) 76%),
+    #09090b !important;
+    box-shadow: inset 0 0 150px rgba(250, 204, 21, 0.25), inset 0 0 80px rgba(168, 85, 247, 0.22);
+}
+body.theme-murderdrones .center-text h1 {
+    background: linear-gradient(180deg, #fef08a 25%, #facc15 65%, #c084fc 100%) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text;
+    -webkit-text-fill-color: transparent !important;
+    filter: drop-shadow(0 4px 20px rgba(250, 204, 21, 0.6)) !important;
+}
+body.theme-murderdrones #searchInput {
+    border-color: #facc15 !important;
+    background-color: rgba(9, 9, 11, 0.92) !important;
+    box-shadow: 0 0 22px rgba(250, 204, 21, 0.85), 0 0 32px rgba(192, 132, 252, 0.5) !important;
+}
+body.theme-murderdrones .PeoplePics:not(.active):not(.is-filtered-out):not([data-role="Teacher"]) {
+    box-shadow: 0 0 calc(26px * var(--grav)) rgba(250, 204, 21, calc(0.85 * var(--grav))) !important;
+    border-color: rgba(192, 132, 252, calc(0.35 + 0.65 * var(--grav))) !important;
+}
+body.theme-murderdrones .scroll-progress-bar {
+    background: linear-gradient(90deg, #09090b, #facc15, #c084fc) !important;
+    filter: drop-shadow(0 2px 8px rgba(250, 204, 21, 0.95)) !important;
+}
+body.theme-murderdrones .wave,
+body.theme-murderdrones .crest {
+    filter: hue-rotate(195deg) saturate(1.7) brightness(1.1);
+}
+body.theme-murderdrones .burj-elevator-hud {
+    border-color: rgba(250, 204, 21, 0.7) !important;
+    color: #fde047 !important;
+}
+body.theme-murderdrones .site-navbar,
+body.theme-murderdrones .synopsis-card {
+    background: linear-gradient(160deg, rgba(14, 14, 18, 0.94), rgba(28, 10, 44, 0.96)) !important;
+    border-color: rgba(250, 204, 21, 0.55) !important;
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.9), 0 0 26px rgba(192, 132, 252, 0.25) !important;
+}

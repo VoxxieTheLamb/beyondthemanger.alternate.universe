@@ -1,0 +1,158 @@
+.PeoplePics.quirk-virelle-dbl {
+    animation: virelleLockdownWire 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #ef4444 !important;
+}
+.PeoplePics.quirk-ella-dbl {
+    animation: ellaCurtainCall 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #fde047 !important;
+}
+.PeoplePics.quirk-tridanio-dbl {
+    animation: tridanioScriptFlip 0.68s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #fde047 !important;
+}
+.PeoplePics.quirk-tesoro-dbl {
+    animation: tesoroLiveMicPop 0.68s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #38bdf8 !important;
+}
+.PeoplePics.quirk-tan-dbl {
+    animation: tanCornerstoneGlow 0.74s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #fde047 !important;
+}
+.PeoplePics.quirk-suzon-dbl {
+    animation: suzonPropCraft 0.68s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #f59e0b !important;
+}
+.PeoplePics.quirk-sevilla-dbl {
+    animation: sevillaDoorLockdown 0.68s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #ef4444 !important;
+}
+.PeoplePics.quirk-sanagustin-dbl {
+    animation: sanAgustinClapper 0.68s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #fde047 !important;
+}
+.PeoplePics.quirk-sanandres-dbl {
+    animation: sanAndresPoliceSiren 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #3b82f6 !important;
+}
+.PeoplePics.quirk-pinpin-dbl {
+    animation: pinpinMicSqueal 0.68s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #f472b6 !important;
+}
+.PeoplePics.quirk-pagarigan-dbl {
+    animation: pagariganVlogZoom 0.68s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #38bdf8 !important;
+}
+.PeoplePics.quirk-operana-dbl {
+    animation: operanaSecurityAlert 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #f59e0b !important;
+}
+.PeoplePics.quirk-olores-dbl {
+    animation: oloresLanternSparkle 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #22d3ee !important;
+}
+.PeoplePics.quirk-mantal-dbl {
+    animation: mantalVipFanScream 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #f472b6 !important;
+}
+.PeoplePics.quirk-mallari-dbl {
+    animation: mallariCurtainSpin 0.74s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #f472b6 !important;
+}
+.PeoplePics.quirk-ibarra-dbl {
+    animation: ibarraRubiksSolve 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #22c55e !important;
+}
+.PeoplePics.quirk-gapasin-dbl {
+    animation: gapasinHandcuffArrest 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #3b82f6 !important;
+}
+.PeoplePics.quirk-delacruz-dbl {
+    animation: delacruzRookSlam 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #fde047 !important;
+}
+.PeoplePics.quirk-delrosario-dbl {
+    animation: delrosarioMukbangWobble 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #fb923c !important;
+}
+.PeoplePics.quirk-deguzman-dbl {
+    animation: deguzmanCostumeSwirl 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #c084fc !important;
+}
+.PeoplePics.quirk-clariza-dbl {
+    animation: clarizaTypewriterCue 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #fde047 !important;
+}
+.PeoplePics.quirk-barcenas-dbl {
+    animation: barcenasPhoneRing 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #22d3ee !important;
+}
+.PeoplePics.quirk-angeles-dbl {
+    animation: angelesMangaSlash 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #f472b6 !important;
+}
+.PeoplePics.quirk-amadora-dbl {
+    animation: amadoraGuidingStar 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #38bdf8 !important;
+}
+.PeoplePics.quirk-uzi-dbl {
+    animation: uziNativityClue 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #22d3ee !important;
+}
+.PeoplePics.quirk-arles-dbl {
+    animation: arlesLanternDefuse 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    border-color: #fde047 !important;
+}
+.PeoplePics:has(img.is-crowbar-pfp) {
+    border-color: #f97316 !important;
+    box-shadow: 0 0 24px rgba(249, 115, 22, 0.95), 0 0 42px rgba(250, 204, 21, 0.65) !important;
+}
+img.is-crowbar-pfp {
+    object-fit: cover;
+    object-position: center;
+}
+.PeoplePics:hover img.is-crowbar-pfp {
+    filter: brightness(1) blur(4px);
+}
+.panel-crowbar-quote {
+    margin: -8px auto 16px auto;
+    padding: 10px 14px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, rgba(67, 20, 7, 0.96), rgba(24, 16, 8, 0.96));
+    border: 1.5px solid #f97316;
+    color: #fed7aa;
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 12.5px;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 0 18px rgba(249, 115, 22, 0.55), 0 0 28px rgba(250, 204, 21, 0.35);
+}
+.panel-crowbar-quote.is-pop {
+    animation: fact-pop-anim 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.PeoplePics.is-niki-card {
+    border-color: #f43f5e !important;
+    box-shadow: 0 0 28px rgba(244, 63, 94, 0.85), 0 0 46px rgba(56, 189, 248, 0.55) !important;
+}
+.PeoplePics img.is-niki-pfp {
+    filter: contrast(1.08) saturate(1.15);
+    transition: transform 0.25s ease, filter 0.25s ease;
+}
+.niki-panel-caption {
+    margin-top: 8px;
+    padding: 8px 12px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, rgba(30, 10, 22, 0.94), rgba(15, 23, 42, 0.94));
+    border: 1px solid #f43f5e;
+    color: #ffe4e6;
+    font-size: 12.5px;
+    font-weight: 700;
+    text-align: center;
+    box-shadow: 0 0 16px rgba(244, 63, 94, 0.4);
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.14s ease, border-color 0.14s ease;
+}
+.niki-panel-caption:hover {
+    border-color: #fde047;
+    transform: scale(1.02);
+}

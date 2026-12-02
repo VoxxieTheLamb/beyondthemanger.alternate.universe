@@ -1,0 +1,46 @@
+:root {
+    /* --- CLASS & TEACHER ROLES --- */
+    --role-teacher-text: #e11d48;
+    --role-teacher-aura: rgba(225, 29, 72, 1);
+    --role-class-director-text: #fb7185;
+    --role-class-director-aura: rgba(251, 113, 133, 1);
+    --role-president-text: #facc15;
+    --role-president-aura: rgba(250, 204, 21, 1);
+    --role-vice-president-text: #c084fc;
+    --role-vice-president-aura: rgba(192, 132, 252, 1);
+    --role-secretary-text: #34d399;
+    --role-secretary-aura: rgba(52, 211, 153, 1);
+    --role-v-secretary-text: #a3e635;
+    --role-v-secretary-aura: rgba(163, 230, 53, 1);
+    --role-treasurer-text: #fb923c;
+    --role-treasurer-aura: rgba(251, 146, 60, 1);
+    --role-auditor-text: #2dd4bf;
+    --role-auditor-aura: rgba(45, 212, 191, 1);
+    --role-PresAdvisor-text: #818cf8;
+    --role-PresAdvisor-aura: rgba(129, 140, 248, 1);
+    --role-student-text: #38bdf8;
+    --role-student-aura: rgba(56, 189, 248, 1);
+    /* --- PRODUCTION TEAMS --- */
+    --role-director-text: #fb7185;
+    --role-director-aura: rgba(251, 113, 133, 1);
+    --role-actor-text: #f472b6;
+    --role-actor-aura: rgba(244, 114, 182, 1);
+    --role-tech-team-text: #60a5fa;
+    --role-tech-team-aura: rgba(96, 165, 250, 1);
+    --role-research-team-text: #a78bfa;
+    --role-research-team-aura: rgba(167, 139, 250, 1);
+    --role-props-team-text: #fbbf24;
+    --role-props-team-aura: rgba(251, 191, 36, 1);
+    --role-costume-team-text: #e879f9;
+    --role-costume-team-aura: rgba(232, 121, 249, 1);
+    --role-script-team-text: #22d3ee;
+    --role-script-team-aura: rgba(34, 211, 238, 1);
+    --role-shadow-team-text: #94a3b8;
+    --role-shadow-team-aura: rgba(148, 163, 184, 1);
+    /* EASTER EGG QUIRKINGS*/
+    --solver-color: #facc15;
+    --solver-aura: rgba(250, 204, 21, 0.95);
+    --solver-glow: rgba(234, 179, 8, 0.65);
+    --solver-tint: rgba(250, 204, 21, 0.14);
+    --solver-caption-text: #fef08a;
+}

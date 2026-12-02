@@ -1,0 +1,195 @@
+body.theme-epic,
+body.theme-epic * {
+    cursor: none !important;
+}
+.epic-olympus-cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 38px;
+    height: 38px;
+    pointer-events: none;
+    z-index: 1000000;
+    opacity: 0;
+    transform-origin: 4px 4px;
+    filter: drop-shadow(0 0 8px rgba(56, 189, 248, 0.85)) drop-shadow(0 0 14px rgba(250, 204, 21, 0.55));
+    transition: opacity 0.15s ease;
+}
+.epic-olympus-cursor.is-visible {
+    opacity: 1;
+}
+.epic-olympus-cursor.is-zeus-bolt {
+    filter: drop-shadow(0 0 10px rgba(250, 204, 21, 0.95)) drop-shadow(0 0 18px rgba(56, 189, 248, 0.85));
+}
+.epic-olympus-cursor.is-striking svg {
+    transform: scale(0.84) rotate(-14deg);
+    transition: transform 0.09s ease;
+}
+.epic-context-menu {
+    position: fixed;
+    min-width: 255px;
+    padding: 12px 14px;
+    background: linear-gradient(165deg, rgba(6, 18, 38, 0.97) 0%, rgba(11, 29, 58, 0.97) 100%);
+    color: #e0f2fe;
+    border: 2px solid #facc15;
+    border-radius: 12px;
+    box-shadow:
+    0 16px 36px rgba(0, 0, 0, 0.82),
+    0 0 24px rgba(56, 189, 248, 0.42),
+    inset 0 0 18px rgba(250, 204, 21, 0.16);
+    backdrop-filter: blur(12px);
+    z-index: 99999;
+    animation: olympusDrop 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.epic-ctx-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1.1px;
+    color: #facc15;
+    border-bottom: 1.5px solid rgba(250, 204, 21, 0.35);
+    padding-bottom: 7px;
+    margin-bottom: 7px;
+}
+.epic-ctx-crest {
+    font-size: 14px;
+    filter: drop-shadow(0 0 6px #38bdf8);
+}
+.epic-ctx-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 7px 9px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #f0f9ff;
+    transition: background 0.14s ease, transform 0.14s ease, color 0.14s ease;
+}
+.epic-ctx-item:hover {
+    background: rgba(56, 189, 248, 0.2);
+    color: #fde047;
+    transform: translateX(3px);
+}
+.epic-ctx-key {
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: #38bdf8;
+    opacity: 0.9;
+}
+.epic-ctx-sep {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(250, 204, 21, 0.4), transparent);
+    margin: 6px 0;
+}
+body.theme-epic .PeoplePics:not([data-role="Teacher"])::before {
+    box-shadow: 0 0 26px rgba(56, 189, 248, 0.85);
+    border-color: #facc15;
+}
+body.theme-epic::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    background: radial-gradient(circle at 50% 14%, rgba(56, 189, 248, 0.28) 0%, rgba(250, 204, 21, 0.1) 42%, transparent 74%);
+    animation: epic-storm-surge 2.8s ease-in-out infinite alternate;
+}
+body.theme-epic::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    box-shadow: inset 0 0 165px rgba(2, 132, 199, 0.72), inset 0 0 70px rgba(250, 204, 21, 0.28);
+    animation: curious-light-breathe 3.2s ease-in-out infinite;
+    will-change: opacity;
+}
+body.theme-epic .wave,
+body.theme-epic .crest {
+    animation-duration: 4.5s !important;
+    filter: hue-rotate(15deg) saturate(1.9) brightness(1.2) drop-shadow(0 0 10px rgba(56, 189, 248, 0.75)) !important;
+}
+body.theme-epic .night-sky-canvas,
+body.theme-hamilton .night-sky-canvas,
+body.theme-doomsday .night-sky-canvas,
+body.party-mode .night-sky-canvas,
+body.search-fx-cornerstone .night-sky-canvas,
+body.theme-red .night-sky-canvas,
+body:not(.theme-red):not(.party-mode):not(.theme-doomsday):not(.theme-faithian):not(.theme-hamilton):not(.theme-epic):not(.theme-murderdrones) .night-sky-canvas {
+    opacity: 1;
+}
+.epic-lightning-flash {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 10004;
+    background: radial-gradient(circle at 50% 20%, rgba(254, 249, 195, 0.55), rgba(56, 189, 248, 0.22) 55%, transparent 85%);
+    animation: bomb-flash-fade 0.42s ease-out forwards;
+}
+.epic-lightning-svg {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    z-index: 10005;
+    animation: bomb-flash-fade 0.5s ease-out forwards;
+}
+body.epic-600-aura .PeoplePics:not([data-role="Teacher"]) {
+    border-color: #38bdf8 !important;
+    box-shadow: 0 0 22px rgba(56, 189, 248, 0.8), 0 0 36px rgba(250, 204, 21, 0.45) !important;
+}
+body.theme-hamilton .night-sky-canvas,
+body.theme-doomsday .night-sky-canvas,
+body.party-mode .night-sky-canvas,
+body.search-fx-cornerstone .night-sky-canvas,
+body.theme-red .night-sky-canvas,
+body:not(.theme-red):not(.party-mode):not(.theme-doomsday):not(.theme-faithian):not(.theme-hamilton):not(.theme-epic):not(.theme-murderdrones) .night-sky-canvas {
+    opacity: 1;
+}
+body.theme-epic {
+    background: linear-gradient(180deg, rgba(4, 18, 34, 0.62) 0%, rgba(10, 6, 18, 0.82) 100%),
+    url('../../otherPics/epic.jfif') center center / cover no-repeat fixed,
+    radial-gradient(circle at 50% 15%, rgba(14, 165, 233, 0.34) 0%, rgba(153, 27, 27, 0.24) 45%, rgba(3, 7, 18, 1) 78%),
+    #030712 !important;
+    box-shadow: inset 0 0 150px rgba(56, 189, 248, 0.3), inset 0 0 70px rgba(250, 204, 21, 0.18);
+}
+body.theme-epic .center-text h1 {
+    background: linear-gradient(180deg, #ffffff 20%, #7dd3fc 65%, #facc15 100%) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text;
+    -webkit-text-fill-color: transparent !important;
+    filter: drop-shadow(0 4px 20px rgba(56, 189, 248, 0.6)) !important;
+}
+body.theme-epic #searchInput {
+    border-color: #facc15 !important;
+    background-color: rgba(4, 16, 32, 0.9) !important;
+    box-shadow: 0 0 22px rgba(56, 189, 248, 0.85), 0 0 32px rgba(250, 204, 21, 0.45) !important;
+}
+body.theme-epic .PeoplePics:not(.active):not(.is-filtered-out):not([data-role="Teacher"]) {
+    box-shadow: 0 0 calc(26px * var(--grav)) rgba(56, 189, 248, calc(0.85 * var(--grav))) !important;
+    border-color: rgba(250, 204, 21, calc(0.35 + 0.65 * var(--grav))) !important;
+}
+body.theme-epic .scroll-progress-bar {
+    background: linear-gradient(90deg, #0284c7, #38bdf8, #facc15, #ef4444) !important;
+    filter: drop-shadow(0 2px 8px rgba(56, 189, 248, 0.95)) !important;
+}
+body.theme-epic .wave,
+body.theme-epic .crest {
+    filter: hue-rotate(15deg) saturate(1.8) brightness(1.15);
+}
+body.theme-epic .burj-elevator-hud {
+    border-color: rgba(250, 204, 21, 0.65) !important;
+    color: #bae6fd !important;
+}
+body.theme-epic .site-navbar,
+body.theme-epic .synopsis-card {
+    background: linear-gradient(160deg, rgba(6, 22, 42, 0.92), rgba(14, 10, 24, 0.96)) !important;
+    border-color: rgba(56, 189, 248, 0.55) !important;
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.85), 0 0 26px rgba(56, 189, 248, 0.25) !important;
+}

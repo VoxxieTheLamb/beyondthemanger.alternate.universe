@@ -1,0 +1,61 @@
+.wavy-frame {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9999;
+    transition: opacity 0.3s ease;
+}
+body.waves-paused .wave,
+body.waves-paused .crest {
+    animation-play-state: paused !important;
+}
+body.waves-hidden .wavy-frame {
+    opacity: 0 !important;
+    visibility: hidden !important;
+}
+body.waves-hidden .wave,
+body.waves-hidden .crest {
+    animation: none !important;
+}
+.wave {
+    position: absolute;
+    background-image: var(--wave-img);
+    background-size: 400px 20px;
+    background-repeat: repeat-x;
+    animation: slide-x 10s linear infinite;
+    animation-direction: var(--wave-dir, normal);
+}
+.wave-top {
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 20px;
+    transform: rotate(180deg);
+}
+.wave-bottom {
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 20px;
+}
+.crest {
+    position: absolute;
+    background-image: var(--wave-do);
+    background-size: 20px 400px;
+    background-repeat: repeat-y;
+    animation: slide-y 10s linear infinite;
+    animation-direction: var(--wave-dir, normal);
+}
+.crest-left {
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 20px;
+}
+.crest-right {
+    top: 0;
+    bottom: 0;
+    right: 0;
+    width: 20px;
+    transform: rotate(180deg);
+}

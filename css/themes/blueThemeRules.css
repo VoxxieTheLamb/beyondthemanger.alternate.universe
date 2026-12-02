@@ -1,0 +1,94 @@
+
+.guiding-light-cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 40px;
+    height: 40px;
+    pointer-events: none;
+    z-index: 1000000;
+    opacity: 0;
+    transform-origin: 4px 4px;
+    filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.95)) drop-shadow(0 0 20px rgba(186, 230, 253, 0.85));
+    transition: opacity 0.15s ease;
+}
+.guiding-light-cursor.is-visible {
+    opacity: 1;
+}
+.guiding-light-cursor.is-guiding svg {
+    transform: scale(1.15) rotate(-8deg);
+    filter: drop-shadow(0 0 18px #ffffff);
+    transition: transform 0.1s ease;
+}
+.guiding-context-menu {
+    position: fixed;
+    min-width: 260px;
+    padding: 12px 14px;
+    background: linear-gradient(165deg, rgba(4, 18, 36, 0.96) 0%, rgba(8, 34, 62, 0.96) 100%);
+    color: #f0f9ff;
+    border: 2px solid #38bdf8;
+    border-radius: 14px;
+    box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.85),
+    0 0 28px rgba(56, 189, 248, 0.5),
+    inset 0 0 20px rgba(186, 230, 253, 0.18);
+    backdrop-filter: blur(12px);
+    z-index: 99999;
+    animation: guidingMistIn 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.guide-ctx-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    color: #bae6fd;
+    border-bottom: 1.5px solid rgba(56, 189, 248, 0.42);
+    padding-bottom: 7px;
+    margin-bottom: 7px;
+}
+.guide-ctx-badge {
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: rgba(56, 189, 248, 0.22);
+    border: 1px solid #38bdf8;
+    color: #ffffff;
+    font-size: 10px;
+}
+.guide-ctx-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 7px 9px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #f0f9ff;
+    transition: background 0.14s ease, transform 0.14s ease, color 0.14s ease;
+}
+.guide-ctx-item:hover {
+    background: rgba(56, 189, 248, 0.24);
+    color: #ffffff;
+    transform: translateX(3px);
+}
+.guide-ctx-key {
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #7dd3fc;
+    opacity: 0.95;
+}
+.guide-ctx-sep {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.55), transparent);
+    margin: 6px 0;
+}
+.guiding-illuminate-flash {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 99990;
+    background: radial-gradient(circle at center, rgba(186, 230, 253, 0.72) 0%, rgba(56, 189, 248, 0.32) 55%, rgba(56, 189, 248, 0) 100%);
+    animation: guidingFlashFade 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}

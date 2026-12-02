@@ -1,0 +1,122 @@
+.codex-tracker-btn {
+    position: fixed;
+    bottom: 150px;
+    left: 24px;
+    right: auto;
+    padding: 7px 14px;
+    border-radius: 999px;
+    background: rgba(5, 10, 35, 0.92);
+    border: 1px solid rgba(250, 204, 21, 0.55);
+    color: #fde047;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.4px;
+    cursor: pointer;
+    z-index: 90;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.65), 0 0 14px rgba(250, 204, 21, 0.25);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.codex-tracker-btn:hover {
+    transform: translateY(-1px) scale(1.04);
+    border-color: #facc15;
+    color: #ffffff;
+    box-shadow: 0 0 18px rgba(250, 204, 21, 0.6);
+}
+.codex-tracker-btn.is-complete {
+    background: linear-gradient(135deg, rgba(250, 204, 21, 0.28), rgba(168, 85, 247, 0.28));
+    border-color: #facc15;
+    color: #fef08a;
+    box-shadow: 0 0 22px rgba(250, 204, 21, 0.75);
+}
+body.panel-is-open[data-panel-dock="left"] .codex-tracker-btn {
+    left: auto;
+    right: 24px;
+}
+.codex-modal-card {
+    max-width: 640px;
+    max-height: 84vh;
+    overflow-y: auto;
+    border-color: rgba(250, 204, 21, 0.7);
+    text-align: left;
+}
+.codex-progress-wrap {
+    margin: 14px 0 18px 0;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(250, 204, 21, 0.35);
+    border-radius: 999px;
+    height: 12px;
+    overflow: hidden;
+}
+.codex-progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #38bdf8, #facc15, #f472b6);
+    border-radius: 999px;
+    transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.codex-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));
+    gap: 10px;
+}
+.codex-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 11px 12px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+.codex-item.is-unlocked {
+    background: linear-gradient(135deg, rgba(250, 204, 21, 0.12), rgba(56, 189, 248, 0.08));
+    border-color: rgba(250, 204, 21, 0.55);
+}
+.codex-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+    background: rgba(5, 10, 35, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    flex-shrink: 0;
+}
+.codex-item.is-unlocked .codex-icon {
+    border-color: #facc15;
+    box-shadow: 0 0 12px rgba(250, 204, 21, 0.4);
+}
+.codex-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+.codex-title {
+    font-size: 12.5px;
+    font-weight: 800;
+    color: rgba(255, 255, 255, 0.55);
+}
+.codex-item.is-unlocked .codex-title {
+    color: #fef08a;
+}
+.codex-hint {
+    font-size: 11px;
+    line-height: 1.35;
+    color: rgba(255, 255, 255, 0.65);
+}
+.codex-master-badge {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #facc15, #f59e0b);
+    color: #050515;
+    font-size: 9.5px;
+    font-weight: 900;
+    letter-spacing: 0.6px;
+    vertical-align: middle;
+}

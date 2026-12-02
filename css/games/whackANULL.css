@@ -1,0 +1,153 @@
+.whack-cyn-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(4, 3, 1, 0.88);
+    backdrop-filter: blur(8px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 10015;
+    padding: 16px;
+}
+.whack-cyn-overlay.active {
+    display: flex;
+}
+.whack-cyn-card {
+    width: 100%;
+    max-width: 420px;
+    background: linear-gradient(165deg, #0c0a04 0%, #191205 100%);
+    border: 2px solid #facc15;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 0 40px rgba(250, 204, 21, 0.45), inset 0 0 24px rgba(250, 204, 21, 0.14);
+    font-family: 'Consolas', 'Courier New', monospace;
+    color: #fefce8;
+    text-align: center;
+}
+.whack-cyn-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1.5px solid rgba(250, 204, 21, 0.35);
+    padding-bottom: 10px;
+    margin-bottom: 12px;
+}
+.whack-cyn-title {
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 0.8px;
+    color: #facc15;
+}
+.whack-cyn-close {
+    background: none;
+    border: none;
+    color: #fef08a;
+    font-size: 24px;
+    cursor: pointer;
+    line-height: 1;
+}
+.whack-cyn-hud {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 10px;
+}
+.whack-stat-pill {
+    padding: 6px 8px;
+    border-radius: 8px;
+    background: rgba(250, 204, 21, 0.1);
+    border: 1px solid rgba(250, 204, 21, 0.35);
+    font-size: 11px;
+    color: #fde047;
+}
+.whack-stat-pill.is-danger {
+    background: rgba(239, 68, 68, 0.14);
+    border-color: rgba(248, 113, 113, 0.45);
+    color: #fca5a5;
+}
+.whack-corrupt-bar-wrap {
+    width: 100%;
+    height: 8px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.1);
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+.whack-corrupt-bar-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #facc15, #ef4444);
+    transition: width 0.15s ease;
+}
+.whack-cyn-sub {
+    font-size: 11.5px;
+    line-height: 1.4;
+    color: #fef08a;
+    margin: 0 0 14px 0;
+    min-height: 32px;
+}
+.whack-cyn-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 16px;
+}
+.whack-node {
+    aspect-ratio: 1 / 1;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 2px solid rgba(250, 204, 21, 0.22);
+    color: rgba(255, 255, 255, 0.25);
+    font-size: 32px;
+    font-weight: 900;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.1s ease, background 0.12s ease, border-color 0.12s ease, box-shadow 0.12s ease;
+}
+.whack-node.is-cyn {
+    background: rgba(250, 204, 21, 0.22);
+    border-color: #facc15;
+    color: #facc15;
+    box-shadow: 0 0 18px rgba(250, 204, 21, 0.65);
+    transform: scale(1.04);
+}
+.whack-node.is-gold {
+    background: rgba(239, 68, 68, 0.26);
+    border-color: #ef4444;
+    color: #fef08a;
+    box-shadow: 0 0 22px rgba(239, 68, 68, 0.8);
+    transform: scale(1.06);
+}
+.whack-node.is-uzi {
+    background: rgba(168, 85, 247, 0.22);
+    border-color: #c084fc;
+    color: #e9d5ff;
+    box-shadow: 0 0 18px rgba(192, 132, 252, 0.65);
+}
+.whack-node.is-hit {
+    transform: scale(0.9);
+}
+.whack-start-btn {
+    width: 100%;
+    padding: 11px 16px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #ca8a04, #facc15);
+    border: none;
+    color: #090702;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 0.6px;
+    cursor: pointer;
+    box-shadow: 0 0 18px rgba(250, 204, 21, 0.5);
+    transition: transform 0.15s ease, opacity 0.15s ease;
+}
+.whack-start-btn:hover:not(:disabled) {
+    transform: translateY(-2px) scale(1.02);
+}
+.whack-start-btn:disabled {
+    opacity: 0.65;
+    cursor: default;
+}

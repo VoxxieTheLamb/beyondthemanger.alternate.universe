@@ -1,0 +1,209 @@
+.People {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 16px;
+    padding: 16px;
+    position: relative;
+}
+.empty-roster-card {
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: max-content;
+    max-width: calc(100% - 32px);
+    margin: 0;
+    padding: 22px 28px;
+    border-radius: 16px;
+    background: rgba(5, 10, 35, 0.92);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(56, 189, 248, 0.45);
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.75);
+    text-align: center;
+    z-index: 20;
+}
+.empty-roster-card.visible {
+    display: block;
+}
+.empty-roster-card p {
+    margin: 0 0 12px 0;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.85);
+}
+.reset-filters-btn {
+    padding: 8px 18px;
+    border-radius: 999px;
+    border: 1px solid #38bdf8;
+    background: rgba(0, 153, 255, 0.2);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+.reset-filters-btn:hover {
+    background: rgba(0, 153, 255, 0.4);
+}
+.PersonWrapper {
+    position: relative;
+    transform-style: preserve-3d;
+}
+.PeoplePics {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-color: #050515;
+    border: 2px solid #ffffff33;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease, opacity 0.3s ease;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.45);
+    --grav: 0;
+    touch-action: manipulation;
+}
+.PeoplePics::before {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    border-radius: 50%;
+    pointer-events: none;
+    opacity: var(--grav, 0);
+    box-shadow: 0 0 24px rgba(56, 189, 248, 0.65), inset 0 0 10px rgba(56, 189, 248, 0.45);
+    border: 2px solid rgba(56, 189, 248, 0.85);
+    z-index: 3;
+    will-change: opacity;
+}
+.PeoplePics.active::before,
+.PeoplePics.is-filtered-out::before {
+    opacity: 0 !important;
+}
+.PeoplePics[data-role="Teacher"]::before {
+    box-shadow: 0 0 34px rgba(255, 42, 95, 0.95), inset 0 0 12px rgba(255, 42, 95, 0.6);
+    border-color: #ff2a5f;
+}
+.PeoplePics::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: radial-gradient(circle at var(--glare-x, 50%) var(--glare-y, 50%), rgba(255, 255, 255, 0.35) 0%, transparent 65%);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease;
+    z-index: 4;
+}
+.PersonWrapper.is-tilting .PeoplePics::after {
+    opacity: 1;
+}
+.PeoplePics img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: filter 0.3s ease;
+    border-radius: 50%;
+}
+.PeoplePics:hover img {
+    filter: brightness(1) blur(4px);
+}
+.PeoplePics:hover {
+    transform: translateY(-4px) scale(1.04);
+    border-color: rgba(56, 189, 248, 0.8);
+    box-shadow: 0 10px 24px rgba(0, 153, 255, 0.35);
+}
+.PeoplePics .overlay-text {
+    position: absolute;
+    box-sizing: border-box;
+    margin: 0;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.9));
+    color: #ffffff;
+    font-family: sans-serif;
+    font-weight: bold;
+    text-align: center;
+    word-wrap: break-word;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 2;
+    font-size: 9.5px;
+    padding: 10px 14px 14px 14px;
+    line-height: 1.15;
+}
+.PeoplePics:hover .overlay-text {
+    opacity: 1;
+}
+.PersonWrapper .PeoplePics.is-filtered-out,
+.PeoplePics.is-filtered-out {
+    opacity: 0.15 !important;
+    transform: scale(0.9) !important;
+    filter: grayscale(0.6) brightness(0.65) !important;
+    pointer-events: none !important;
+}
+.PersonWrapper .PeoplePics.is-filtered-out ~ .portrait-role-pip,
+.PeoplePics.is-filtered-out ~ .portrait-role-pip {
+    opacity: 0.15 !important;
+    transition: opacity 0.3s ease;
+}
+.PeoplePics.is-birthday {
+    border: 3px solid #ffd700 !important;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.85);
+}
+.PersonWrapper.is-birthday::after {
+    content: "🎂";
+    position: absolute;
+    top: -6px;
+    right: -2px;
+    font-size: 26px;
+    z-index: 10;
+    pointer-events: none;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.85));
+}
+.monogram-avatar {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #0f2952, #050a23);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #38bdf8;
+    text-shadow: 0 0 14px rgba(56, 189, 248, 0.55);
+    user-select: none;
+}
+.portrait-role-pip {
+    position: absolute;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #050a23;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    z-index: 6;
+    pointer-events: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+}
+.pip-actor {
+    bottom: 2px;
+    right: 2px;
+    border: 1.5px solid #f472b6;
+}
+.pip-officer {
+    top: 2px;
+    left: 2px;
+    border: 1.5px solid #facc15;
+}
+.pip-crew {
+    bottom: 2px;
+    left: 2px;
+    border: 1.5px solid #38bdf8;
+}

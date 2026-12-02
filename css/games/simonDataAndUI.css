@@ -1,0 +1,43 @@
+.simon-pads-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.simon-pad-btn {
+    height: 74px;
+    border-radius: 12px;
+    border: 2px solid var(--pad-clr);
+    background: color-mix(in srgb, var(--pad-clr) 18%, #09122e);
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 900;
+    cursor: pointer;
+    transition: transform 0.1s ease, background 0.12s ease, box-shadow 0.12s ease;
+}
+
+.simon-pad-btn.is-lit,
+.simon-pad-btn:active {
+    background: var(--pad-clr);
+    color: #050a23;
+    box-shadow: 0 0 22px var(--pad-clr);
+    transform: scale(1.05);
+}
+
+.simon-start-btn {
+    width: 100%;
+    padding: 10px 14px;
+    border-radius: 999px;
+    border: none;
+    background: linear-gradient(135deg, #0284c7, #38bdf8);
+    color: #04081a;
+    font-size: 13px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.simon-start-btn:disabled {
+    opacity: 0.6;
+    cursor: default;
+}

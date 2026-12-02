@@ -10,15 +10,9 @@
     <meta property="og:image" content="AFCS.jpg">
     <link rel="icon" type="image/png" href="mainpics/AFCS.jpg">
     <title>Beyond The Manger</title>
-    <link rel="stylesheet" href="css/Root.css">
-    <link rel="stylesheet" href="css/Searches.css">
-    <link rel="stylesheet" href="css/More.css">
-    <link rel="stylesheet" href="css/FunStuff.css">
-    <link rel="stylesheet" href="css/GAMES.css">
-    <link rel="stylesheet" href="css/EasterEggs.css">
-    <link rel="stylesheet" href="css/DoubleClick.css">
-    <link rel="stylesheet" href="css/MediaStuff.css">
-</head>
+    <link rel="stylesheet" href="css/startAll.css">
+    <script src="js/importAll.js"></script>
+    <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
 <body>
     <div class="wavy-frame">
         <div class="wave wave-top"></div>
@@ -32,17 +26,17 @@
                 <h1>Beyond The Manger:<br><span class="subtitle-main">When Faith Becomes The Key</span></h1>
                 <h2>A Grade Seven Production</h2>
             </div>
-            
+
             <div class="bottom-item">
                 <hr />
             </div>
         </div>
         <br /><br />
-        
-        
+
+
         <div class="center">
             <h1 class="join">Join us...</h1>
-            
+
         </div>
         <div class="center">
             <img class="Poster" width="300" height="300" />
@@ -50,7 +44,7 @@
         <div class="center">
             <h1 class="scene">To watch the scene unfold...</h1>
         </div>
-        
+
         <div class="center">
             <div class="video">
                 <video data-src="trailer.mp4" loop muted playsinline>
@@ -58,7 +52,7 @@
                 </video>
             </div>
         </div>
-        
+
         <section class="synopsis-section">
             <div class="synopsis-card">
                 <div class="synopsis-badges">
@@ -66,13 +60,13 @@
                     <span class="story-pill">Grade 7 – Psalms</span>
                     <span class="story-pill">Paskong AFCS 2026</span>
                 </div>
-                
-                
+
+
                 <h2 class="synopsis-heading">About the Play</h2>
                 <p class="synopsis-tagline">
                     “The clock is ticking, and faith is their only way out.”
                 </p>
-                
+
                 <div class="synopsis-story">
                     <div class="countdown-wrapper" id="showtimeCountdown">
                         <span class="countdown-label">⏳ Countdown to Showtime — December 17, 2026</span>
@@ -107,7 +101,7 @@
                         Trapped with just a childhood memory and her friends' sudden focus, Jenn races the clock to uncover the truth.
                     </p>
                 </div>
-                
+
                 <div class="timeline-section">
                     <span class="timeline-heading">📅 Production Roadmap — Road to December 17</span>
                     <div class="timeline-track-wrap">
@@ -117,7 +111,7 @@
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="synopsis-meta-grid">
                     <div class="story-stat">
                         <span class="stat-label">Setting</span>
@@ -132,12 +126,12 @@
                         <span class="stat-value">6 Parts • Taglish Stage Play</span>
                     </div>
                 </div>
-                
+
                 <div class="theme-banner">
                     <span class="theme-label">Core Theme</span>
                     <p class="theme-quote">“We rise because Jesus Christ is our Cornerstone.”</p>
                 </div>
-                
+
                 <div class="event-details-bar">
                     <div class="event-detail-item">
                         <span class="detail-icon">📅</span>
@@ -162,15 +156,15 @@
                     </div>
                 </div>
             </div>
-            
+
         </section>
-        
+
         <br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
-        
+
         <div class="center">
             <h1>STUDENTS!!</h1>
         </div>
-        
+
         <div class="center">
             <div class="filter-bar">
                 <span class="faction-bar-label">Team Factions:</span>
@@ -186,7 +180,7 @@
                 <button class="filter-btn shadow" data-filter="Shadow Team">Shadow</button>
             </div>
         </div>
-        
+
         <div class="center">
             <div class="faction-bar" id="factionBar">
                 <span class="faction-bar-label">Story Factions:</span>
@@ -197,7 +191,7 @@
                 <button class="filter-btn faction-btn" data-faction="fans">Fans Club</button>
             </div>
         </div>
-        
+
         <div class="center">
             <div class="search-wrapper">
                 <div class="center" style="gap: 10px; align-items: center; margin-bottom: 16px;">
@@ -215,7 +209,7 @@
         <div class="center">
             <p id="matchCount"></p>
         </div>
-        
+
         <div class="People">
             <!-- BOYS -->
             <div class="PersonWrapper">
@@ -231,7 +225,7 @@
                     <img src="mainpics/recca.jpg" width="200" height="200" alt="Amadora, Recca Raizen" />
                 </div>
             </div>
-            
+
             <div class="PersonWrapper">
                 <div class="PeoplePics" data-birthday="March 21, 2013" data-role="Student" data-bio="Add here">
                     <h3 class="overlay-text">Angeles, Prince Paulo B.</h3>
@@ -408,7 +402,7 @@
                 </div>
             </div>
         </div>
-        
+
         <footer class="teaser-footer">
             <div class="footer-content">
                 <p class="footer-school">Antipolo Faith Christian School Inc. • S.Y. 2026–2027</p>
@@ -427,7 +421,7 @@
         </footer>
     </div>
     <div id="panelOverlay">
-        
+
     </div>
     <div id="sidePanel" class="side-panel">
         <button class="close-btn" aria-label="Close panel">×</button>
@@ -459,7 +453,7 @@
         </div>
     </div>
     <button id="shortcutHelpBtn" class="shortcut-help-btn" title="Keyboard Shortcuts (?)">?</button>
-    
+
     <div id="shortcutModal" class="vip-modal-overlay">
         <div class="vip-modal-card shortcut-card" style="max-height: 82vh; overflow-y: auto;">
             <button id="closeShortcutModal" class="vip-close-btn">&times;</button>
@@ -510,11 +504,11 @@
                     <kbd>Shift + Click Pill</kbd>
                     <span>Cycle Themes Backward</span>
                 </div>
-                
+
                 <div style="margin: 10px 0 4px 0; font-size: 11px; font-weight: 900; letter-spacing: 0.9px; color: #38bdf8; text-transform: uppercase;">
                     🎮 Arcade & Portal Search Codes
                 </div>
-                
+
                 <div class="shortcut-row">
                     <kbd>[null]</kbd>
                     <span>Whack-a-Cyn Core Defense</span>
@@ -546,25 +540,5 @@
             </div>
         </div>
     </div>
-    
-    <script src="js/Configuration.js"></script>
-    <script src="js/Core.js"></script>
-    <script src="js/AudioVisuals.js"></script>
-    <script src="js/People.js"></script>
-    <script src="js/SearchPart.js"></script>
-    <script src="js/SidePanel.js"></script>
-    <script src="js/Modals.js"></script>
-    <script src="js/Physics.js"></script>
-    <script src="js/Quirks.js"></script>
-    <script src="js/unlocks.js"></script>
-    <script src="js/altEgo.js"></script>
-    <script src="js/normal.js"></script>
-    <script src="js/fun.js"></script>
-    <script src="js/GAMES.js"></script>
-    <script src="js/characterInteractions.js"></script>
-    <script src="js/doubleClicks.js"></script>
-    <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
-    <script src="js/backEnd.js"></script>
-    <script src="js/Complex.js"></script>
 </body>
 </html>

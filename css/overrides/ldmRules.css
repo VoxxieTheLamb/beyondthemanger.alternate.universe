@@ -1,0 +1,34 @@
+body.ldm-active::before,
+body.ldm-active::after,
+body.ldm-active .night-sky-canvas {
+    display: none !important;
+    animation: none !important;
+}
+body.ldm-active .site-navbar,
+body.ldm-active .synopsis-card,
+body.ldm-active .side-panel,
+body.ldm-active .burj-elevator-hud,
+body.ldm-active .empty-roster-card,
+body.ldm-active .panel-overlay,
+body.ldm-active .vip-modal-overlay {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+}
+body.ldm-active .wave,
+body.ldm-active .crest {
+    filter: none !important;
+    animation-play-state: paused !important;
+}
+body.ldm-active .reveal-on-scroll,
+body.ldm-active .PersonWrapper.reveal-on-scroll .PeoplePics,
+body.ldm-active .PersonWrapper.reveal-on-scroll .portrait-role-pip {
+    filter: none !important;
+    transition: opacity 0.2s ease !important;
+}
+body.ldm-active .PeoplePics,
+body.ldm-active .PeoplePics img {
+    transition: none !important;
+}
+body.ldm-active .PeoplePics:hover img {
+    filter: brightness(0.65) !important;
+}

@@ -1,0 +1,254 @@
+.compare-battle-launch-btn {
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1.5px solid #ef4444;
+    background: linear-gradient(135deg, #dc2626, #f59e0b);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 900;
+    cursor: pointer;
+    box-shadow: 0 0 14px rgba(239, 68, 68, 0.55);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.compare-battle-launch-btn:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 20px rgba(250, 204, 21, 0.75);
+}
+.battle-arena-wrap {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.battle-fighters-row {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 12px;
+    align-items: center;
+}
+.battle-fighter-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1.5px solid rgba(56, 189, 248, 0.45);
+    border-radius: 16px;
+    padding: 14px 10px;
+    text-align: center;
+    transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.battle-fighter-card.is-hit {
+    animation: battleHitShake 0.32s ease;
+    border-color: #ef4444;
+}
+.battle-avatar {
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 8px auto;
+    border: 2.5px solid #38bdf8;
+    font-size: 28px;
+}
+.battle-fname {
+    font-size: 14px;
+    font-weight: 900;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+.battle-hp-bar {
+    width: 100%;
+    height: 10px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.12);
+    overflow: hidden;
+    margin-bottom: 5px;
+}
+.battle-hp-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #22c55e, #4ade80);
+    transition: width 0.25s ease;
+}
+.battle-hp-fill.is-low {
+    background: linear-gradient(90deg, #dc2626, #f87171);
+}
+.battle-hp-text {
+    font-size: 11px;
+    font-weight: 800;
+    color: #bae6fd;
+}
+.battle-mid-vs {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+.battle-turn-tag {
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: rgba(250, 204, 21, 0.18);
+    border: 1px solid #facc15;
+    color: #fde047;
+    font-size: 10px;
+    font-weight: 900;
+}
+.battle-vs-text {
+    font-size: 24px;
+}
+.battle-log-box {
+    padding: 10px 14px;
+    border-radius: 12px;
+    background: rgba(0, 0, 0, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #fef08a;
+    text-align: center;
+}
+.battle-controls {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 8px;
+}
+.battle-move-btn {
+    padding: 10px 12px;
+    border-radius: 12px;
+    border: 1px solid rgba(56, 189, 248, 0.5);
+    background: rgba(56, 189, 248, 0.14);
+    color: #e0f2fe;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: transform 0.15s ease, background 0.15s ease;
+}
+.battle-move-btn:hover:not(:disabled) {
+    background: rgba(56, 189, 248, 0.28);
+    transform: translateY(-2px);
+}
+.battle-move-btn.is-ult {
+    border-color: #facc15;
+    background: linear-gradient(135deg, rgba(202, 138, 4, 0.35), rgba(239, 68, 68, 0.3));
+    color: #fef08a;
+}
+.battle-move-btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+.compare-online-launch-btn {
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1.5px solid #38bdf8;
+    background: linear-gradient(135deg, #0284c7, #6366f1);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 900;
+    cursor: pointer;
+    box-shadow: 0 0 14px rgba(56, 189, 248, 0.55);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.compare-online-launch-btn:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 20px rgba(99, 102, 241, 0.75);
+}
+.online-lobby-wrap {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.online-lobby-header {
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    color: #38bdf8;
+    text-align: center;
+}
+.online-selected-fighter {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px;
+    border-radius: 14px;
+    background: rgba(56, 189, 248, 0.1);
+    border: 1px solid rgba(56, 189, 248, 0.4);
+    text-align: left;
+}
+.online-selected-fighter img {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #facc15;
+}
+.online-f-label {
+    font-size: 10px;
+    font-weight: 800;
+    color: #93c5fd;
+}
+.online-f-name {
+    font-size: 15px;
+    font-weight: 900;
+    color: #ffffff;
+}
+.online-f-ult {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: #fde047;
+}
+.online-lobby-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+.online-box {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 14px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+}
+.online-box h4 {
+    margin: 0;
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #bae6fd;
+}
+.online-code-display {
+    padding: 8px;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.55);
+    border: 1.5px dashed rgba(250, 204, 21, 0.45);
+    font-family: monospace;
+    font-size: 18px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #94a3b8;
+    user-select: all;
+}
+.online-code-display.is-ready {
+    border-style: solid;
+    border-color: #facc15;
+    color: #fde047;
+    box-shadow: 0 0 16px rgba(250, 204, 21, 0.4);
+}
+.online-code-input {
+    padding: 8px 10px;
+    border-radius: 10px;
+    border: 1.5px solid #38bdf8;
+    background: rgba(5, 10, 35, 0.9);
+    color: #ffffff;
+    font-family: monospace;
+    font-size: 15px;
+    font-weight: 900;
+    text-align: center;
+    text-transform: uppercase;
+}
+.online-status-bar {
+    padding: 9px 12px;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.45);
+    font-size: 12px;
+    font-weight: 700;
+    color: #a7f3d0;
+    text-align: center;
+}

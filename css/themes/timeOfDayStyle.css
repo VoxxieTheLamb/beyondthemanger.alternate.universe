@@ -1,0 +1,30 @@
+body.sky-morning:not(.search-fx-cornerstone):not(.search-fx-dubai):not(.theme-doomsday):not(.theme-faithian):not(.theme-hamilton):not(.theme-epic):not(.theme-murderdrones) {
+    background: radial-gradient(circle at 50% 10%, rgba(56, 189, 248, 0.45) 0%, rgba(14, 116, 144, 0.30) 42%, rgba(3, 15, 48, 1) 78%), #030f30 !important;
+    background-attachment: fixed !important;
+}
+body.sky-afternoon:not(.search-fx-cornerstone):not(.search-fx-dubai):not(.theme-doomsday):not(.theme-faithian):not(.theme-hamilton):not(.theme-epic):not(.theme-murderdrones) {
+    background: radial-gradient(circle at 50% 15%, rgba(14, 165, 233, 0.38) 0%, rgba(29, 78, 216, 0.24) 45%, rgba(2, 10, 42, 1) 75%), #020a2a !important;
+    background-attachment: fixed !important;
+}
+body.sky-sunset:not(.search-fx-cornerstone):not(.search-fx-dubai):not(.theme-doomsday):not(.theme-faithian):not(.theme-hamilton):not(.theme-epic):not(.theme-murderdrones) {
+    background: radial-gradient(circle at 50% 18%, rgba(251, 146, 60, 0.35) 0%, rgba(190, 24, 93, 0.24) 42%, rgba(12, 5, 36, 1) 75%), #0c0524 !important;
+    background-attachment: fixed !important;
+}
+body.sky-night:not(.search-fx-cornerstone):not(.search-fx-dubai):not(.theme-doomsday):not(.theme-faithian):not(.theme-hamilton):not(.theme-epic):not(.theme-murderdrones) {
+    background: radial-gradient(circle at 50% 18%, rgba(0, 119, 255, 0.18) 0%, rgba(0, 0, 34, 1) 62%), #000022 !important;
+    background-attachment: fixed !important;
+}
+.night-sky-canvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+body.search-fx-cornerstone .night-sky-canvas,
+body:not(.theme-red):not(.party-mode):not(.theme-doomsday):not(.theme-faithian):not(.theme-hamilton):not(.theme-epic):not(.theme-murderdrones) .night-sky-canvas {
+    opacity: 1;
+}

@@ -1,0 +1,131 @@
+
+.quirk-chess-knight {
+    position: fixed;
+    font-size: 38px;
+    color: #facc15;
+    text-shadow: 0 4px 14px rgba(0, 0, 0, 0.9), 0 0 16px rgba(250, 204, 21, 0.85);
+    pointer-events: none;
+    z-index: 10005;
+    opacity: 0;
+    margin-left: -19px;
+    margin-top: -19px;
+    transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.25s ease;
+}
+.PeoplePics.quirk-cuber-spin {
+    animation: cuber-spin-360 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.quirk-radio-bubble {
+    position: fixed;
+    transform: translate(-50%, -125%);
+    background: rgba(5, 22, 16, 0.95);
+    color: #6ee7b7;
+    border: 1.5px solid #34d399;
+    border-radius: 12px;
+    padding: 5px 11px;
+    font-family: monospace;
+    font-size: 11px;
+    font-weight: bold;
+    white-space: nowrap;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.75), 0 0 12px rgba(52, 211, 153, 0.45);
+    pointer-events: none;
+    z-index: 10006;
+    animation: manga-pop 1.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.PeoplePics.quirk-radio-ping {
+    border-color: #34d399 !important;
+    box-shadow: 0 0 18px rgba(52, 211, 153, 0.85) !important;
+}
+.quirk-bomb-flash {
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle, rgba(254, 240, 138, 0.85) 0%, rgba(239, 68, 68, 0.55) 45%, transparent 80%);
+    pointer-events: none;
+    z-index: 10006;
+    animation: bomb-flash-fade 0.6s ease-out forwards;
+}
+.quirk-bomb-icon {
+    position: fixed;
+    font-size: 48px;
+    transform: translate(-50%, -50%) scale(0.5);
+    pointer-events: none;
+    z-index: 10007;
+    animation: bomb-pop 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+body.quirk-bomb-shake .main-content-layout {
+    animation: screen-shake 0.45s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+.quirk-manga-bubble {
+    position: fixed;
+    transform: translate(-50%, -120%);
+    background: #ffffff;
+    color: #050a23;
+    border: 2px solid #050a23;
+    border-radius: 14px;
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: 800;
+    white-space: nowrap;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.65);
+    pointer-events: none;
+    z-index: 10006;
+    animation: manga-pop 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.quirk-float-pop {
+    position: fixed;
+    font-size: 32px;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 10006;
+    animation: float-up-fade 0.9s ease-out forwards;
+}
+.quirk-star-glow {
+    position: fixed;
+    font-size: 36px;
+    filter: drop-shadow(0 0 14px rgba(250, 204, 21, 0.95));
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 10006;
+    animation: float-up-fade 1s ease-out forwards;
+}
+.PeoplePics.quirk-zerotwo-flip {
+    animation: zerotwo-card-flip 0.55s cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+.PeoplePics.quirk-zerotwo-flip,
+.PeoplePics:has(img.is-zerotwo-pfp) {
+    border-color: #f472b6 !important;
+    box-shadow: 0 0 24px rgba(244, 114, 182, 0.85), 0 0 40px rgba(239, 68, 68, 0.55) !important;
+}
+img.is-zerotwo-pfp {
+    object-fit: cover;
+    object-position: center top;
+}
+.PeoplePics:hover img.is-zerotwo-pfp {
+    filter: brightness(1) blur(4px);
+}
+.gxr-floating-heart {
+    position: fixed;
+    font-size: 26px;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 10008;
+    filter: drop-shadow(0 0 10px rgba(244, 114, 182, 0.9));
+    animation: gxr-heart-rise 1.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.gxr-love-banner {
+    position: fixed;
+    top: 84px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 10px 24px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, rgba(131, 24, 67, 0.96), rgba(30, 27, 75, 0.96));
+    border: 1.5px solid #f472b6;
+    color: #fce7f3;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.85), 0 0 26px rgba(244, 114, 182, 0.8);
+    z-index: 10007;
+    pointer-events: none;
+    animation: manga-pop 2.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}

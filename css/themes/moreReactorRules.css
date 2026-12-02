@@ -1,0 +1,91 @@
+.reactor-guess-box {
+    display: none;
+    margin: 18px auto 6px auto;
+    padding: 18px 20px;
+    border-radius: 16px;
+    background: rgba(2, 18, 12, 0.9);
+    border: 1px solid #00ff66;
+    box-shadow: 0 0 24px rgba(0, 255, 102, 0.28), inset 0 0 18px rgba(0, 188, 255, 0.14);
+    text-align: center;
+    animation: fadeInDetail 0.3s ease;
+}
+body.party-mode .reactor-guess-box {
+    display: block;
+}
+.reactor-guess-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    font-family: monospace;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.8px;
+    color: #00ff66;
+}
+.reactor-clues {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin: 12px 0 14px 0;
+}
+.reactor-clue-pill {
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: rgba(0, 255, 102, 0.1);
+    border: 1px solid rgba(0, 255, 102, 0.45);
+    color: #bbf7d0;
+    font-size: 12px;
+    font-weight: bold;
+}
+.reactor-options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    margin-bottom: 12px;
+}
+.reactor-opt-btn {
+    padding: 9px 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(0, 188, 255, 0.5);
+    background: rgba(5, 15, 35, 0.85);
+    color: #e0f2fe;
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.reactor-opt-btn:hover:not(:disabled) {
+    background: rgba(0, 255, 102, 0.18);
+    border-color: #00ff66;
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+.reactor-opt-btn.is-correct {
+    background: rgba(0, 255, 102, 0.3);
+    border-color: #00ff66;
+    color: #ffffff;
+    box-shadow: 0 0 14px rgba(0, 255, 102, 0.65);
+}
+.reactor-opt-btn.is-wrong {
+    background: rgba(239, 68, 68, 0.25);
+    border-color: #f87171;
+    color: #fca5a5;
+    opacity: 0.7;
+}
+.reactor-footer-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.reactor-status-msg {
+    font-family: monospace;
+    font-size: 12px;
+    color: #00bcff;
+    min-height: 16px;
+    margin-bottom: 10px;
+}
