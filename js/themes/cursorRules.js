@@ -528,7 +528,8 @@ function startPartyHackerCursor() {
 function startGuidingLightCursor() {
     function isGuidingLightActive() {
         const b = document.body.classList;
-        return !b.contains('theme-griefer')
+        return !b.contains('is-in-archives')
+        && !b.contains('theme-griefer')
         && !b.contains('theme-hamilton')
         && !b.contains('theme-epic')
         && !b.contains('theme-doomsday')
@@ -541,6 +542,7 @@ function startGuidingLightCursor() {
         && !b.contains('theme-murderdrones')
         && !b.contains('party-mode');
     }
+
 
 
     const guideCursor = document.createElement('div');
@@ -834,6 +836,51 @@ function startMischievousLightCursor() {
         playBeep(146.83, 0.09, 'sawtooth', 0.035);
     }, { passive: true });
 }
+function startArchivesCursor() {
+    const cursorEl = document.createElement('div');
+    cursorEl.className = 'archives-custom-cursor';
+    cursorEl.style.cssText = 'position:fixed;top:0;left:0;width:34px;height:34px;pointer-events:none;z-index:2147483647;opacity:0;will-change:transform;transition:opacity 0.15s ease;filter:drop-shadow(0 0 8px rgba(250,204,21,0.85));';
+    cursorEl.innerHTML = `
+        <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5 4L14 27L17.5 18.5L26 15L5 4Z" fill="#0f172a" stroke="#fde047" stroke-width="1.8" stroke-linejoin="round"/>
+            <circle cx="24" cy="24" r="6" stroke="#fde047" stroke-width="1.5" stroke-dasharray="3 2" fill="rgba(250,204,21,0.12)"/>
+            <polygon points="24,19.5 25.2,22.8 28.5,24 25.2,25.2 24,28.5 22.8,25.2 19.5,24 22.8,22.8" fill="#fde047"/>
+        </svg>
+    `;
+    document.body.appendChild(cursorEl);
+
+    let active = false;
+
+    window.addEventListener('pointermove', (e) => {
+        const inArchives = document.body.classList.contains('is-in-archives');
+        if (!inArchives) {
+            if (active) {
+                cursorEl.style.opacity = '0';
+                cursorEl.classList.remove('is-visible');
+                active = false;
+            }
+            return;
+        }
+        if (!active) {
+            cursorEl.style.opacity = '1';
+            cursorEl.classList.add('is-visible');
+            active = true;
+        }
+        cursorEl.style.transform = `translate3d(${e.clientX - 4}px, ${e.clientY - 4}px, 0)`;
+    }, { passive: true });
+
+    document.addEventListener('pointerleave', () => {
+        cursorEl.style.opacity = '0';
+        cursorEl.classList.remove('is-visible');
+        active = false;
+    });
+
+    window.addEventListener('pointerdown', () => {
+        if (!document.body.classList.contains('is-in-archives')) return;
+        cursorEl.classList.add('is-clicking');
+        setTimeout(() => cursorEl.classList.remove('is-clicking'), 140);
+    }, { passive: true });
+}
 function startCursorGlow() {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
@@ -977,3 +1024,4 @@ function startCursorGlow() {
 
     document.addEventListener('mouseleave', () => { glow.style.opacity = '0'; });
 }
+

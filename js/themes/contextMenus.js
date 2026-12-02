@@ -1155,8 +1155,9 @@ function startGuidingLightContextMenu() {
 
     function isGuidingLightActive() {
         const b = document.body.classList;
-        return !b.contains('theme-griefer') &&
-        !b.contains('theme-hamilton')
+        return !b.contains('is-in-archives')
+        && !b.contains('theme-griefer')
+        && !b.contains('theme-hamilton')
         && !b.contains('theme-epic')
         && !b.contains('theme-doomsday')
         && !b.contains('theme-faithian')
@@ -1168,6 +1169,7 @@ function startGuidingLightContextMenu() {
         && !b.contains('theme-murderdrones')
         && !b.contains('party-mode');
     }
+
 
     function closeGuidingMenu() {
         if (guidingMenu) {
@@ -1309,6 +1311,90 @@ function startGuidingLightContextMenu() {
                     playBeep(659.25, 0.12, 'sine', 0.04);
                 } else if (act === 'print') {
                     setTimeout(() => window.print(), 100);
+                }
+            });
+        });
+    }, true);
+}
+function startArchivesContextMenu() {
+    let archMenu = null;
+
+    function closeArchivesMenu() {
+        if (archMenu) {
+            archMenu.remove();
+            archMenu = null;
+        }
+    }
+
+    window.addEventListener('pointerdown', (e) => {
+        if (archMenu && !e.target.closest('.archives-context-menu')) {
+            closeArchivesMenu();
+        }
+    }, { passive: true });
+
+    window.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeArchivesMenu();
+    });
+
+    window.addEventListener('scroll', closeArchivesMenu, { passive: true });
+
+    document.addEventListener('contextmenu', (e) => {
+        if (!document.body.classList.contains('is-in-archives')) return;
+        e.preventDefault();
+        closeArchivesMenu();
+
+        const menu = document.createElement('div');
+        menu.className = 'archives-context-menu';
+        menu.innerHTML = `
+            <div class="archives-ctx-header">
+                <span>🏛️ ARCHIVE VAULT</span>
+                <span>PSALMS</span>
+            </div>
+            <div class="archives-ctx-item" data-tab="codex">
+                <span>🔐 Secrets Codex</span>
+                <span class="archives-ctx-key">Tab 1</span>
+            </div>
+            <div class="archives-ctx-item" data-tab="lore">
+                <span>📜 Play Lore</span>
+                <span class="archives-ctx-key">Tab 2</span>
+            </div>
+            <div class="archives-ctx-item" data-tab="dossiers">
+                <span>🎭 Cast Dossiers</span>
+                <span class="archives-ctx-key">Tab 3</span>
+            </div>
+            <div class="archives-ctx-item" data-tab="relics">
+                <span>🏺 Relics & Artifacts</span>
+                <span class="archives-ctx-key">Tab 4</span>
+            </div>
+            <div class="archives-ctx-sep"></div>
+            <div class="archives-ctx-item" data-act="return">
+                <span>► Return to Main Stage</span>
+                <span class="archives-ctx-key">→</span>
+            </div>
+        `;
+
+        document.body.appendChild(menu);
+        archMenu = menu;
+
+        const rect = menu.getBoundingClientRect();
+        const safeX = Math.min(window.innerWidth - rect.width - 10, Math.max(10, e.clientX));
+        const safeY = Math.min(window.innerHeight - rect.height - 10, Math.max(10, e.clientY));
+        menu.style.left = `${safeX}px`;
+        menu.style.top = `${safeY}px`;
+
+        if (typeof playBeep === 'function') playBeep(659.25, 0.05, 'triangle', 0.035);
+
+        menu.querySelectorAll('.archives-ctx-item').forEach(item => {
+            item.addEventListener('click', () => {
+                const tab = item.dataset.tab;
+                const act = item.dataset.act;
+                closeArchivesMenu();
+
+                if (tab && typeof window.openTheArchives === 'function') {
+                    window.openTheArchives(tab);
+                } else if (act === 'return') {
+                    document.body.classList.remove('is-in-archives');
+                    if (typeof playBeep === 'function') playBeep(440, 0.07, 'sine', 0.04);
                 }
             });
         });

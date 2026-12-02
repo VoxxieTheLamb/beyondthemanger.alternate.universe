@@ -32,7 +32,7 @@ function startAll() {
   startPraiseBGM();
   startDoomsdayRift();
   startNGuest();
-  startSecretCodex();
+  startTheArchives();
   startDynamicTabPanel();
   startUziAlterEgo();
   startSolverOverhaul();
@@ -162,6 +162,9 @@ function startAll() {
   startDoggieGuest();
   startTeslaGuest();
   handleDoubleClick();
+  startArchivesCursor();
+  startArchivesContextMenu();
+
 }
 if (document.readyState === 'loading') {
   document.addEventListener('DOMContentLoaded', startAll);

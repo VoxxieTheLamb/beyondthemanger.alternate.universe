@@ -9,6 +9,7 @@
         'js/ui/sidePanelRules.js',
         'js/ui/miscModals.js',
         'js/ui/faqSection.js',
+        'js/ui/archivesLore.js',
 
         'js/roster/peopleQuirks.js',
         'js/roster/physicsRules.js',
@@ -45,10 +46,12 @@
 
         'js/core/startAll.js'
     ];
-
     const target = document.head || document.documentElement;
     scripts.forEach((src) => {
         const s = document.createElement('script');
+        s.onerror = () => {
+            console.error(`Failed to load: ${src}`);
+        };
         s.src = src;
         s.async = false;
         target.appendChild(s);

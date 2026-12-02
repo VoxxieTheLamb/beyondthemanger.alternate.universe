@@ -462,6 +462,14 @@ function startAfcsShopData() {
             price: 500,
             desc: 'Ultimate flex badge for high rollers of the Burj Sky Casino.',
             badgeText: '💎 AFCS Mogul'
+        },
+        {
+            id: 'fx_archive_glow',
+            category: 'fx',
+            icon: '✨',
+            name: 'Add Glow (Celestial Aura)',
+            price: 500,
+            desc: 'Infuses every glassmorphic Archive entry and stage portrait with a radiant golden-cyan aura.'
         }
     );
     window.shopGetOwned = function () {
@@ -750,7 +758,15 @@ function startAfcsShopEffects() {
             } catch (e) {}
         }, item.tempoMs || 420);
     };
-
+    function syncArchiveGlowEffect() {
+        try {
+            const owned = JSON.parse(localStorage.getItem('afcs_shop_owned') || '[]');
+            const eq = JSON.parse(localStorage.getItem('afcs_shop_equipped') || '{}');
+            const hasGlow = Array.isArray(owned) && owned.includes('fx_archive_glow');
+            const isDisabled = eq && eq.fx_archive_glow === false;
+            document.body.classList.toggle('archives-celestial-glow', hasGlow && !isDisabled);
+        } catch (_) {}
+    }
     window.shopSyncGriefClasses = function () {
         const eq = window.shopGetEquipped();
         const isGriefEquipped = eq.theme === 'theme_griefer';

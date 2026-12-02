@@ -10,6 +10,8 @@
 @import "sections/faqSectionRules.css";
 @import "sections/feedbackButtonRules.css";
 
+@import "ui/theArchives.css";
+
 @import "roster/searchPillRules.css";
 @import "roster/peopleRules.css";
 @import "roster/roleHighlighting.css";
