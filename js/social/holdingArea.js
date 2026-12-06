@@ -1,4 +1,4 @@
-/*let caught = false;
+let caught = false;
 
 function checkDevTools() {
     if (caught) return;
@@ -82,4 +82,3 @@ function triggerEasterEgg() {
         document.documentElement.innerHTML = "";
         window.location.replace("about:blank");
     }
-*/
