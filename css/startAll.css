@@ -15,7 +15,7 @@
 @import "roster/searchPillRules.css";
 @import "roster/peopleRules.css";
 @import "roster/roleHighlighting.css";
-@import "roster/alterEgosPips.css";
+@import "roster/alterEgosPIPs.css";
 @import "roster/basketballLegends.css";
 @import "roster/compactViewRules.css";
 
@@ -53,10 +53,10 @@
 
 @import "games/arcadeOverlay.css";
 @import "games/tcgLooks.css";
-@import "games/battleDataAndUi.css";
-@import "games/PJSKDataAndUi.css";
-@import "games/simonDataAndUi.css";
-@import "games/chessDataAndUi.css";
+@import "games/battleDataAndUI.css";
+@import "games/PJSKDataAndUI.css";
+@import "games/simonDataAndUI.css";
+@import "games/chessDataAndUI.css";
 @import "games/whackANULL.css";
 
 @import "overrides/ldmRules.css";
